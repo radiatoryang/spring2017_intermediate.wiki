@@ -14,7 +14,7 @@
 HOMEWORK GOES BELOW HERE
 ***
 
-# WEEK 1 HOMEWORK, due Jan 30
+# WEEK 1 HOMEWORK, due Jan 31
 ### complete handouts "Unity Interface and 3D space", "Intro to Code 4+5"
 ### journal 01: "the door problem", read and write a short response 
 ### make a "poetic landscape"
