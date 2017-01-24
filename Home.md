@@ -15,7 +15,7 @@ HOMEWORK GOES BELOW HERE
 ***
 
 # WEEK 1 HOMEWORK, due Jan 31
-### complete handouts "Unity Interface and 3D space", "Intro to Code 4+5"
+### complete handouts "Unity Interface and 3D space", "Intro to Code 4+5" (you'll get these in lab on Thurs)
 ### journal 01: "the door problem", read and write a short response https://github.com/radiatoryang/spring2017_intermediate/wiki/Week-01,-The-Door-Problem
 ### make a "poetic landscape"
 - using the Unity Terrain tool, make a landscape ([Unity manual + guide here](https://docs.unity3d.com/Manual/terrain-UsingTerrains.html))
