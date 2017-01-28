@@ -50,3 +50,13 @@ The weirdest sounding job is the UX/Usability Researcher.  I am not entirely sur
 The difference between game development and game design is that game design is a specific area in the process of game development.  Game design is about designing certain features of a game that is already in the motion of being made and produced.  Game development is the actual process of developing a game from scratch and game design is one of the types of areas that is involved within game development.  Game development is Macro while Game Design is Micro.
 
 *** 
+
+Best: System designer. Since I come from an economics background, having the ability to build, create, analyze, and tweak a system is the most interesting challenge listed. I also think it’s one of the only programming jobs that has a better grip of the overall design of the game. The gameplay programmer is typically more focused on small or specific parts of the game and the core engineer is focus on the pure engineering of the game, compared to a system designer who understands how all the elements come together. 
+
+Worst: Customer support. Simply put, I don’t think I have the patience to work in customer service. I think it also would be fairly repetitive in comparison to many of these jobs. 
+
+Weirdest: Localization. I always had difficulty learning new languages. At the same time, I love listening to different languages and accents. It would be weird for me because I’d theoretically love doing it, but I wouldn’t be any good at it. It would also be weird to view projects from such different points of view. 
+
+Design vs Development: Design is a step involved in game development. Both involve decisions, iterations, and adaptations. Game development is the collective process of creating, updating, and maintaining a game. Most projects should follow the general pattern of brainstorming, making decisions, playtesting, and then updating the game based on what you find while playtesting. All these steps involve both design and development since you have to work with different ideas, as well as different ways of implement those ideas. 
+
+***
