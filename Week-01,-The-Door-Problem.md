@@ -61,3 +61,11 @@ Weirdest: Localization. I always had difficulty learning new languages. At the s
 Design vs Development: Design is a step involved in game development. Both involve decisions, iterations, and adaptations. Game development is the collective process of creating, updating, and maintaining a game. Most projects should follow the general pattern of brainstorming, making decisions, playtesting, and then updating the game based on what you find while playtesting. All these steps involve both design and development since you have to work with different ideas, as well as different ways of implement those ideas. 
 
 ***
+
+While a lot of the jobs sounded good, the game designer definitely sounded like the best job. I think it's kind of bias because half the article is on the game designers job. I probably would still pick the game designer even if it only got a  once sentence blurb like everything else, but other jobs still seem appealing. 
+
+The worst job would either be the monetization designer or the QA tester. The monetization designer seems awful because its a job about exploiting the most exploitable people, and the QA tester seems awful because of the insanity of repetition. 
+
+Honestly, none of the jobs seems weird to me. Most of them seem like vital parts of the process that need people to work on them. The UX / usability researcher would have to be the position I'd pick out the most weird because it does not seem much different than the person who would hire the other employees. 
+
+Game development seems to be the larger process of game design. The designer has one role on a team of people who are all game developers, regardless of which role they fill. A couple of the jobs, like CEO, might be removed enough from the process where they are not game designers, but I feel like that would be a more subjective use of the label
