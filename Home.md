@@ -34,6 +34,7 @@ UPLOAD A WEBGL PLAYER ONTO ITCH.IO AND LINK TO IT BELOW!
 * (example) Robert: https://radiatoryang.itch.io/shapeshit
 * Sam: https://srl447.itch.io/poetic-landscape-
 * Cameron: https://camerondhall.itch.io/game-dev-poetic-landscape
+* Nick: https://neissa.itch.io/poetic-landscape
 
 
 
