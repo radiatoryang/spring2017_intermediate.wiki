@@ -50,6 +50,7 @@ The weirdest sounding job is the UX/Usability Researcher.  I am not entirely sur
 The difference between game development and game design is that game design is a specific area in the process of game development.  Game design is about designing certain features of a game that is already in the motion of being made and produced.  Game development is the actual process of developing a game from scratch and game design is one of the types of areas that is involved within game development.  Game development is Macro while Game Design is Micro.
 
 *** 
+Cameron:
 
 Best: System designer. Since I come from an economics background, having the ability to build, create, analyze, and tweak a system is the most interesting challenge listed. I also think it’s one of the only programming jobs that has a better grip of the overall design of the game. The gameplay programmer is typically more focused on small or specific parts of the game and the core engineer is focus on the pure engineering of the game, compared to a system designer who understands how all the elements come together. 
 
