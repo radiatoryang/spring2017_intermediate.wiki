@@ -62,6 +62,8 @@ Design vs Development: Design is a step involved in game development. Both invol
 
 ***
 
+Sam:
+
 While a lot of the jobs sounded good, the game designer definitely sounded like the best job. I think it's kind of bias because half the article is on the game designers job. I probably would still pick the game designer even if it only got a  once sentence blurb like everything else, but other jobs still seem appealing. 
 
 The worst job would either be the monetization designer or the QA tester. The monetization designer seems awful because its a job about exploiting the most exploitable people, and the QA tester seems awful because of the insanity of repetition. 
