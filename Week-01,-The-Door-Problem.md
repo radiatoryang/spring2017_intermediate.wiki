@@ -38,3 +38,15 @@ The weirdest would definitely be CEO. I would feel so uncomfortable making execu
 Game Design differs from development in that development is taking the theory established by design and putting it to the test to build it. I think in art (criticism) terms, Game Design decisions affect the "content" of the project, while Development decisions affect the "form" of it.
 
 ***
+
+Nick:
+
+The Job that sounds best to me is Creative Director.  This is the guy that ultimately decides what goes in the game and what does not.  He is not the designer, artist, or programmer but his role is vital in the entire design process as they are the one that gives the ideas and the go-ahead to the project.
+
+The job that sounds the worst to me is the Legal position.  It does not sound like the most enjoyable job as it seems to provide somewhat of a possible barrier and limitations to the project as to what the designers and artists can come up with  for the game.
+
+The weirdest sounding job is the UX/Usability Researcher.  I am not entirely sure what the person does within the team but sounds like someone who finds resources that can be of use to the development process but am not certain since it seems that they are finding testers for their problems when the QA department seems to be doing that.
+
+The difference between game development and game design is that game design is a specific area in the process of game development.  Game design is about designing certain features of a game that is already in the motion of being made and produced.  Game development is the actual process of developing a game from scratch and game design is one of the types of areas that is involved within game development.  Game development is Macro while Game Design is Micro.
+
+*** 
