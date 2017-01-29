@@ -85,3 +85,15 @@ Weirdest: Based on the article, Customer Support sounds the strangest to me beca
 Game development is the holistic process of building the game, including the design, visuals, audio, and scripting, delivering on the physical copy of the game. Game design is the planning stages that consider the necessary features of the game. 
 
 ***
+
+Simon: 
+
+Best: I like to do a little bit of everything creative when making a game, so I guess creative director would be the best job out of this list. It's the closest thing to the "idea guy" that exists.
+
+Worst: QA sounds like the worst kind of monotonous slog. Checking other people's mistakes does not sound like the most rewarding or fulfilling job. You also don't have any input on the direction of the game, which would be infuriating.
+
+Weirdest: Community managers have a really difficult and unique job. The community managers I've met have all had bizarre stories about the forums or communities they manage. I'm not sure if I'd love or hate this job, but I'm sure it'd be an interesting time. 
+
+Game development is the process of constructing a digital game through programming, creating and implementing art assets, and a host of other activities while game design is the process of solving problems to communicate intent through interactivity. You can design a game without developing it, but you cannot develop a game without designing it. 
+
+***
