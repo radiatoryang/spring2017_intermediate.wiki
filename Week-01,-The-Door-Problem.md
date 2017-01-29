@@ -71,3 +71,17 @@ The worst job would either be the monetization designer or the QA tester. The mo
 Honestly, none of the jobs seems weird to me. Most of them seem like vital parts of the process that need people to work on them. The UX / usability researcher would have to be the position I'd pick out the most weird because it does not seem much different than the person who would hire the other employees. 
 
 Game development seems to be the larger process of game design. The designer has one role on a team of people who are all game developers, regardless of which role they fill. A couple of the jobs, like CEO, might be removed enough from the process where they are not game designers, but I feel like that would be a more subjective use of the label
+
+***
+
+Grant:
+
+Best: The Gameplay Programmer job fits the best for me. Given a clear set of instructions on how the door is meant to behave, I would fine coding to be the most clear cut and straight-forward task. 
+
+Worst: I would imagine that the Legal job would be the worst task because combing the entirety of the game, not just doors, in order to eliminate all legal issues that could possibly come up in the game design. In addition, if copyrighted material were to be used, the legal team would have to coordinate and outline contracts with the respective parties.
+
+Weirdest: Based on the article, Customer Support sounds the strangest to me because it doesn't seem realistic that people would contact the company directly in order to solve the game. Most people consult online forums and videos for something like that.
+
+Game development is the holistic process of building the game, including the design, visuals, audio, and scripting, delivering on the physical copy of the game. Game design is the planning stages that consider the necessary features of the game. 
+
+***
