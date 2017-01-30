@@ -97,3 +97,15 @@ Weirdest: Community managers have a really difficult and unique job. The communi
 Game development is the process of constructing a digital game through programming, creating and implementing art assets, and a host of other activities while game design is the process of solving problems to communicate intent through interactivity. You can design a game without developing it, but you cannot develop a game without designing it. 
 
 ***
+
+Ben H 
+
+Best: Gameplay programmer and level designer appeal the most to me since they are the intersection of my skills and being very hands on with the game.  I like the idea of directly influencing the way the world works and how its laid out or what the player's actions are and how they behave.  
+
+Worst: Monetization designer seems like the most soul crushing to me.  I don't really want to try and gouge the eyes out of players at every door they open.
+
+Weirdest: PR definitely seems the weirdest to me, just because I can never tell when they're being earnest or just trying to sell me on something.  They seem too corporate to be a community manager but also too lowkey to be a producer or CEO or something.  Kinda strange.
+
+In my opinion, game developers are anyone who had a hand in making the game happen whereas game designers specifically contribute to the core mechanics, level layout, system structures, etc.  So I guess, game development is the total sum of the processes needed to make a game and game design is just one of those processes (albeit one of the most important ones).
+
+***
