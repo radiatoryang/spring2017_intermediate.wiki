@@ -36,6 +36,7 @@ UPLOAD A WEBGL PLAYER ONTO ITCH.IO AND LINK TO IT BELOW!
 * Cameron: https://camerondhall.itch.io/game-dev-poetic-landscape
 * Nick: https://neissa.itch.io/poetic-landscape
 * Ben H: https://benhaderle.itch.io/poetic-landscape
+* Kate Smith: https://katesmith.itch.io/poetic-landscape-kate-smith
 
 
 
