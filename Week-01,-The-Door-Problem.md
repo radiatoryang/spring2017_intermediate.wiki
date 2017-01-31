@@ -109,3 +109,13 @@ Weirdest: PR definitely seems the weirdest to me, just because I can never tell 
 In my opinion, game developers are anyone who had a hand in making the game happen whereas game designers specifically contribute to the core mechanics, level layout, system structures, etc.  So I guess, game development is the total sum of the processes needed to make a game and game design is just one of those processes (albeit one of the most important ones).
 
 ***
+
+Gabe Rush
+
+Best: While Creative director sounds really nice, I think I'm gonna have to say Game Designer. Putting together the overarching structure while keeping in mind both the technical and ideological goals of the game seems like a challenge worth pursuing the most.
+
+Worst: Legal. Probably the farthest from the actual development, and in a way the most impactful if something really bad crops up.
+
+Weirdest: QA tester. Doesn't seem terrible, but essentially you've got to be throwing yourself at a brick wall with your eyes closed over and over and trying to gauge where a brick is missing solely by the impact. Could be nice I guess?
+
+Based on my experience, game development is simply contribution to the creation of a game in a way that appears in the final "physical" product. Game design is different in that it is the creation of the blueprint for the game that becomes the product. Basically, if games were an Ikea chair, Designers make the instructions for the chair, and Developers actually build it.
