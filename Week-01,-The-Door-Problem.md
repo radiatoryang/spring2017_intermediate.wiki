@@ -230,3 +230,15 @@ Worst: I could never be a "Concept Artist."  Drawing is a talent I wish I had as
 Weirdest: Like the Monetization Designer, I never knew a "UX / Usability Researcher" existed.  The description wasn't very helpful in understanding what exactly they do.  I don't see how it's any different from a QA leader.
 
 Dev vs Design: Game design is the process of crafting and balancing the rules. Game development is putting these rules into effect by producing a product.
+
+***
+
+Julian:
+
+Best: Animator. I really like many of the design positions but lately I've been really interested in animation and the function it plays within the worlds games create. I'm interested in how objects move within these spaces and animation is crucial to make this effective. 
+
+Worst: Legal. I know that the reason this job exists is to prevent the game from getting into big issues in the future, but I hate the idea of having to limit the design team because of reasons that have nothing to do with the game itself.
+
+Weirdest: PR. I find it weird to be looking out for what parts of the game should be talked about before anyone has even played the game. I kind of wish this job didn't exist but I can see it's importance in getting people to actually play your game.
+
+Dev vs Design: Design happens inside your head. Development tries to get this design out of your head. There is an element of design in both of them, the difference is where the design takes place.
