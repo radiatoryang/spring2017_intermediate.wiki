@@ -148,10 +148,6 @@ Design vs. Development: Design is thinking about how to make a game and make it 
 
 ***
 Molly
-which sounds like the best job to you?
-- which sounds like the worst?
-- which sounds the weirdest?
-- How is game development different from game design?
 
 Best: Creative Director. I've always tended to enjoy being in sort of directorial positions. I used to direct in theater, and I loved guiding my actors into doing the things that our show (and I) required of them, but also learning from my actors and their collaborations with each other new ways to do interesting things. Simply put, I like being the boss, but I enjoy it because I like guiding/managing people towards a common goal and not just because of my UNQUENCHABLE THIRST FOR POWER.
 
