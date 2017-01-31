@@ -138,6 +138,7 @@ Design vs Dev: The way I think about it is that Game Design is just about making
 ***
 
 Kate:
+
 Best: The best sounding role for me would be the creative director. I have a lot of ideas that I want to see realized, and that role would be the way to ensure your vision gets made. I also think that the project manager role seems good because I like organizing things and delegating tasks and keeping track of what is being done on a big project. I like knowing that this group of people will have this done by this date and that group will have something else done by that date.
 
 Worst: The worst for me would be monetization designer, because it seems the most soulless and non-game-related of the jobs.
