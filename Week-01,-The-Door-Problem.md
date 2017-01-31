@@ -118,4 +118,4 @@ Worst: Legal. Probably the farthest from the actual development, and in a way th
 
 Weirdest: QA tester. Doesn't seem terrible, but essentially you've got to be throwing yourself at a brick wall with your eyes closed over and over and trying to gauge where a brick is missing solely by the impact. Could be nice I guess?
 
-Based on my experience, game development is simply contribution to the creation of a game in a way that appears in the final "physical" product. Game design is different in that it is the creation of the blueprint for the game that becomes the product. Basically, if games were an Ikea chair, Designers make the instructions for the chair, and Developers actually build it.
+Based on my experience, game development is simply contribution to the creation of a game in a way that appears in the final "physical" product. Game design is different, but a part of development, in that it is the creation of the blueprint for the game that becomes the product. Basically, if games were an Ikea chair, Designers make the instructions for the chair, and Developers actually build it.
