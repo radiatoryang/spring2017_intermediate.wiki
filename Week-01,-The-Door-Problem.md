@@ -202,3 +202,18 @@ Tyler:
 -Weirdest: UI Designer. I think it would be a fascinating job, but it seems like it would require a different kind of design learning, while also comprehending game design. How do you implement UI seamlessly in a world that belongs to real, tangible things and physics?
 
 -From what I’ve learned so far at the Game Center, game design is more focused on crafting a system from an idea—coming up with those fun or competitive features and assuring that a game is game-like. Game development is about the process of game creation entailing design and all other facets—the art, audio, code, and more.
+
+
+***
+
+Matthew:
+
+-Best: It's fairly difficult to pick which sounds the best as a lot of them sound super interesting. Having to choose, I would go with either Gameplay Programmer or AI Programmer as I like coding and figuring out how to code solutions to problems people give me. That said, I also like creative agency and ability to have my ideas heard. I wouldn't want to just code what other people tell me to all day. A work environment where there is creative dialogue between designers and engineers/programmers would be necessary for me.
+
+-Worst: I'm gonna have to go with Localization cause the idea of translating scripts or other stuff all day sounds like torture.
+
+-Weirdest: Release Engineer. I'm sure their job description was overly simplified but I can just picture someone in an office yelling out the time at random intervals and everyone freaking out...
+
+- Design vs Dev:
+     -- Design: What are we making?
+     -- Development: How are we making it?
