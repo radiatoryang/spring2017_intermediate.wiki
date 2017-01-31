@@ -145,3 +145,20 @@ Worst: The worst for me would be monetization designer, because it seems the mos
 Weirdest: Producer, just because I have a pretty firm grasp on what a producer is in the film industry but based on the article’s description, I’m not sure what a video game producer does.
 
 Design vs. Development: Design is thinking about how to make a game and make it work well, creating many systems that interact with each other to form a coherent game. Development is more the process of taking the creative idea the designer has made and turning it into a game, turning the idea into a final product through many different processes.
+
+***
+Molly
+which sounds like the best job to you?
+- which sounds like the worst?
+- which sounds the weirdest?
+- How is game development different from game design?
+
+Best: Creative Director. I've always tended to enjoy being in sort of directorial positions. I used to direct in theater, and I loved guiding my actors into doing the things that our show (and I) required of them, but also learning from my actors and their collaborations with each other new ways to do interesting things. Simply put, I like being the boss, but I enjoy it because I like guiding/managing people towards a common goal and not just because of my UNQUENCHABLE THIRST FOR POWER.
+
+Worst: Core Engine Programmer. I'm not too shabby at code, but the thought of messing with and existing engine or creating my own engine gives me the heebie jeebies. Like I'm anxious right now just thinking about it.
+
+Weirdest: Probably Monetization Designer? That's not exactly a job one thinks of having when working on a video game, but I guess it does make sense, especially if your game has micro-transactions or DLC or things like that that needs someone to work out what monetary value to assign to gameplay features. I'd probably be shit at it though, considering how bad I am with money.
+
+Development vs. Design: Game Development I think encompasses game design, like it's a part of the development process. Development includes game design but also includes the implementation of that design in code, and that includes all of the coding, lighting, AV juiciness that isn't always thought of in just the designing aspect. Game Design provides the blueprint for the rest of Game Development, if that makes sense.
+
+***
