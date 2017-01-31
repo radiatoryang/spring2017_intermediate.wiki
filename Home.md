@@ -45,3 +45,4 @@ UPLOAD A WEBGL PLAYER ONTO ITCH.IO AND LINK TO IT BELOW!
 * Marcus: https://mguimaraes42.itch.io/poetic-landscape
 * Duy: https://ddlamm.itch.io/poetic-landscape
 * Matthew: https://miniruss.itch.io/intermediategamedev-project1-poeticlandscape
+* Snippy: https://the-snipster.itch.io/poetic-landscape
