@@ -142,6 +142,7 @@ Kate:
 Best: The best sounding role for me would be the creative director. I have a lot of ideas that I want to see realized, and that role would be the way to ensure your vision gets made. I also think that the project manager role seems good because I like organizing things and delegating tasks and keeping track of what is being done on a big project. I like knowing that this group of people will have this done by this date and that group will have something else done by that date.
 
 Worst: The worst for me would be monetization designer, because it seems the most soulless and non-game-related of the jobs.
+
 Weirdest: Producer, just because I have a pretty firm grasp on what a producer is in the film industry but based on the article’s description, I’m not sure what a video game producer does.
 
 Design vs. Development: Design is thinking about how to make a game and make it work well, creating many systems that interact with each other to form a coherent game. Development is more the process of taking the creative idea the designer has made and turning it into a game, turning the idea into a final product through many different processes.
