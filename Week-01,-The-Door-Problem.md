@@ -168,3 +168,15 @@ Worst: Core Engine Programmer. The title sounds intimidating, and having to “o
 Weirdest: Localization. I figured there might be translators if the game were to be released in other languages, but I never knew the title until now. Also sounds like a lot of work.
 
 Development vs Design: Personally, I’ve always visualized design to be the ideas and mechanics that are thought about beforehand and maybe written on a notebook, while development is applying and putting those ideas into code and systems.
+
+***
+
+Ben Bello:
+
+Best Job: Solid tie for me between Creative Director and Writer. I've always wanted to be able to take the worlds I imagine and try to recreate them faithfully within a game and being a Creative Director most certainly provides the kind of creative control needed for that. However, I would also like to make that world come to life through engaging characters which requires countless hours dedicated to writing.
+
+Worst: Core Engine Programmer would have to take this spot. I certainly don't think programming is the worst thing in the world, but I recognize it's not my strongest asset, nor something I find incredibly fun to do.
+
+Weirdest: Monetization Designer. I can't even begin to really understand how you would quantify the value of opening of a door within a game in real money.
+
+Design vs. Development: Development is the big umbrella that Design and many other facets of game making falls under. Game Design focuses on what the game itself is, how the systems within the game work, how players interact with the game, etc. Development encompasses this but also takes into account deadlines, budget, programming the code the game will be built upon, QA testing, etc.
