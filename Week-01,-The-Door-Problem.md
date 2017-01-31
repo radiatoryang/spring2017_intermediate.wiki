@@ -158,3 +158,13 @@ Weirdest: Probably Monetization Designer? That's not exactly a job one thinks of
 Development vs. Design: Game Development I think encompasses game design, like it's a part of the development process. Development includes game design but also includes the implementation of that design in code, and that includes all of the coding, lighting, AV juiciness that isn't always thought of in just the designing aspect. Game Design provides the blueprint for the rest of Game Development, if that makes sense.
 
 ***
+
+Duy
+
+Best: Creative Director. I’ve always leaned towards designing and coming up with ideas for games, and I think the position of a creative director will allow me to exercise my creativity. (and maybe a bit less coding)
+
+Worst: Core Engine Programmer. The title sounds intimidating, and having to “optimize the code” to allow more things in the game, that sounds like a lot of work.
+
+Weirdest: Localization. I figured there might be translators if the game were to be released in other languages, but I never knew the title until now. Also sounds like a lot of work.
+
+Development vs Design: Personally, I’ve always visualized design to be the ideas and mechanics that are thought about beforehand and maybe written on a notebook, while development is applying and putting those ideas into code and systems.
