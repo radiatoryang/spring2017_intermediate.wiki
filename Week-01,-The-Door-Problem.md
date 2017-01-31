@@ -214,6 +214,6 @@ Matthew:
 
 -Weirdest: Release Engineer. I'm sure their job description was overly simplified but I can just picture someone in an office yelling out the time at random intervals and everyone freaking out...
 
-- Design vs Dev:
+-Design vs Dev:
      -- Design: What are we making?
      -- Development: How are we making it?
