@@ -38,6 +38,4 @@ UPLOAD A WEBGL PLAYER ONTO ITCH.IO AND LINK TO IT BELOW!
 * Ben H: https://benhaderle.itch.io/poetic-landscape
 * Kate Smith: https://katesmith.itch.io/poetic-landscape-kate-smith
 * Tyler Finley: https://tfinz.itch.io/poetic-landscape
-
-
-
+* Julian: https://solimporta.itch.io/eightlinepoem
