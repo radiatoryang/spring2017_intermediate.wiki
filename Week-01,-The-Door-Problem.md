@@ -180,3 +180,13 @@ Worst: Core Engine Programmer would have to take this spot. I certainly don't th
 Weirdest: Monetization Designer. I can't even begin to really understand how you would quantify the value of opening of a door within a game in real money.
 
 Design vs. Development: Development is the big umbrella that Design and many other facets of game making falls under. Game Design focuses on what the game itself is, how the systems within the game work, how players interact with the game, etc. Development encompasses this but also takes into account deadlines, budget, programming the code the game will be built upon, QA testing, etc.
+
+***
+Marcus:
+Best: I wouldn’t mind being a tools programmer, though that isn’t my professional ambition.   I really enjoy building things that make other people’s lives easier, and that’s basically a tools programmer’s job description.
+
+Worst: QA Tester.  For big AAA games, this is necessary.  But it involves reducing a game into all its moving parts, stripping away any sort of aesthetic value it has in a way that seems soul-crushing
+
+Weirdest: Producer.  In other fields, producers are basically in charge of running the whole show.  Why is the producer in this article focused on something so mundane?
+
+Game design is imagining and testing game systems to make them as successful as possible.  Game development is taking those systems and building them out to be playable.  It comes in whenever the developers cross between imagining and testing.
