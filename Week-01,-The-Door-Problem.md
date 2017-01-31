@@ -243,3 +243,12 @@ Worst: Legal. I know that the reason this job exists is to prevent the game from
 Weirdest: PR. I find it weird to be looking out for what parts of the game should be talked about before anyone has even played the game. I kind of wish this job didn't exist but I can see it's importance in getting people to actually play your game.
 
 Dev vs Design: Design happens inside your head. Development tries to get this design out of your head. There is an element of design in both of them, the difference is where the design takes place.
+
+***
+Kas:
+For me, I think the best conjunction of the medium is in the role of the designer. My approach is normally to create the world first and from there let this influence all my design decisions. I like to ask myself first: what is the purpose of this place? What is the meaning of this thing I am creating? Then I can move ahead to actually craft a system that communicates what I want to say. 
+Development, in some sense, becomes a larger categorization with which to describe the process of producing a game from start to finish. It requires one to take into account things that are real barriers outside of the game itself (i.e. time/money/marketing). 
+Overall, the worst roles would include anything beyond design and some sort of hands-on work with the game itself (including PR and the business sides of game dev).
+The weirdest would have to be Monetization Designer, since it’s literally a task created by the most vile aspects of the game industry.
+
+
