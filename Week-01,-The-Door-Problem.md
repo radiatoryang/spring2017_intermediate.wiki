@@ -119,3 +119,17 @@ Worst: Legal. Probably the farthest from the actual development, and in a way th
 Weirdest: QA tester. Doesn't seem terrible, but essentially you've got to be throwing yourself at a brick wall with your eyes closed over and over and trying to gauge where a brick is missing solely by the impact. Could be nice I guess?
 
 Based on my experience, game development is simply contribution to the creation of a game in a way that appears in the final "physical" product. Game design is different, but a part of development, in that it is the creation of the blueprint for the game that becomes the product. Basically, if games were an Ikea chair, Designers make the instructions for the chair, and Developers actually build it.
+
+
+***
+
+
+Snippy
+
+Best: Concept Artist and Character Artist. I'm also interested in being able to turn the concepts into real game assets tho, so maybe Environmental Artist/Asset Artist as well?
+
+Worst: Core Engine Programmer. It sounds like a nightmare job for someone who's not that interested or have the propensity for code like me. It's basically one of the most important job (in my opinion) because the core engine programmer optimizes the systems and allows all the other ppl to build the assets and add extra stuff in the game.
+
+Weirdest: UX/Usability Researcher. I've always wondered how corporations recruit playtesters for the game in development. How do they put up ads? Do they just scout people out in private? I've never seen any kind of call for playtesters from big game companies. The Craig's List thing was just a weird weird touch because Craig's List is the place you go to for shady purposes. 
+
+
