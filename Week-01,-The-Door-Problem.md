@@ -132,4 +132,5 @@ Worst: Core Engine Programmer. It sounds like a nightmare job for someone who's 
 
 Weirdest: UX/Usability Researcher. I've always wondered how corporations recruit playtesters for the game in development. How do they put up ads? Do they just scout people out in private? I've never seen any kind of call for playtesters from big game companies. The Craig's List thing was just a weird weird touch because Craig's List is the place you go to for shady purposes. 
 
+Design vs Dev: The way I think about it is that Game Design is just about making the game itself, hence the "design" part - coming up with the concepts, mechanics, implementing it into the computers and turning it into a viable game. Game Development is the whole process, and it aims to sell the game as a product - making the game in the constraints of time, resources and market interest, and then also market and advertise the game to make profit from it.
 
