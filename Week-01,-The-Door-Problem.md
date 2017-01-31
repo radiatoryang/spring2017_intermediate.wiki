@@ -190,3 +190,15 @@ Worst: QA Tester.  For big AAA games, this is necessary.  But it involves reduci
 Weirdest: Producer.  In other fields, producers are basically in charge of running the whole show.  Why is the producer in this article focused on something so mundane?
 
 Game design is imagining and testing game systems to make them as successful as possible.  Game development is taking those systems and building them out to be playable.  It comes in whenever the developers cross between imagining and testing.
+
+***
+
+Tyler:
+
+-Best: Environment Artist (with more control) or Writer. Space and atmosphere play a huge role in my mood every day, so to toy with that to create special places would be awesome. However, I would probably butt heads with the artists who envision their own way the space should look and feel. I also love story games and would be interested in just seeing what writing for games is like.
+
+-Worst: Customer Support. I can be a people person, but it is soul-sucking. I’d much rather be involved in the creative process than be interfacing with customers.
+
+-Weirdest: UI Designer. I think it would be a fascinating job, but it seems like it would require a different kind of design learning, while also comprehending game design. How do you implement UI seamlessly in a world that belongs to real, tangible things and physics?
+
+-From what I’ve learned so far at the Game Center, game design is more focused on crafting a system from an idea—coming up with those fun or competitive features and assuring that a game is game-like. Game development is about the process of game creation entailing design and all other facets—the art, audio, code, and more.
