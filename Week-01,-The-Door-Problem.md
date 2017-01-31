@@ -218,3 +218,15 @@ Matthew:
 
      - Design: What are we making?
      - Development: How are we making it?
+
+***
+
+Turner:
+
+Best: I personally love the idea of a "Monetization Designer."  I find it amusing that such a position might actually exist.  I am interested in this position mainly because I find great appeal in the business strategies and systems of today's tech industry.  
+
+Worst: I could never be a "Concept Artist."  Drawing is a talent I wish I had as it would make my artistic career a lot easier.  However, because I lack the very basic necessary skills I feel that I would be futile at any sort of concept art.
+
+Weirdest: Like the Monetization Designer, I never knew a "UX / Usability Researcher" existed.  The description wasn't very helpful in understanding what exactly they do.  I don't see how it's any different from a QA leader.
+
+Dev vs Design: Game design is the process of crafting and balancing the rules. Game development is putting these rules into effect by producing a product.
