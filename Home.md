@@ -22,7 +22,8 @@ HOMEWORK GOES BELOW HERE
 
 ## develop: a 2-5 minute top-down 2.5D "treasure hunt" game
 - short game about exploring a space, finding landmarks / clues, culminating in a "treasure"
-- code the following:
+- take 1-2 minutes to briefly sketch the entire game world... a little bit of planning will save you a lot of time
+- prototype and code the following systems:
     - a simple character controller that lets us move around using WASD / ArrowKeys
     - a hint system that measures the distance / player position, and offers appropriate text clues, for example:
          <pre>if ( Vector3.Distance(player.position, palmTree.position) > 10f ) { uiText.text = "go West until the palm tree!"; }
