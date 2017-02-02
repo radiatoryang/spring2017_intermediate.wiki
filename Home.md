@@ -33,7 +33,22 @@ HOMEWORK GOES BELOW HERE
     - 4+ unique landmark models (a shipwreck? a duck-shaped rock? a palm tree? a giant floating apple?)
     - the treasure object
 - when you replace art assets in-game, just parent the Maya models to your prototype objects, and turn off the placeholders... e.g. if you had a capsule character controller, drag your new Maya character onto the player object, then turn off the capsule's mesh renderer... there, done! do NOT remake the entire object from scratch
+
 ***
+add links to treasure hunt WebGL players below here:
+***
+
+
+
+
+
+
+
+
+
+
+***
+week 1
 ***
 
 # WEEK 1 HOMEWORK, due Jan 31
