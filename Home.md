@@ -18,7 +18,7 @@ HOMEWORK GOES BELOW HERE
 
 # WEEK 2 HOMEWORK, due Feb 7
 
-## journal 02: read 10PRINT ch. 10
+## journal 02: read 10PRINT ch. 10 https://github.com/radiatoryang/spring2017_intermediate/wiki/Week-02-journal,-10PRINT-ch.-10
 
 ## develop: a 2-5 minute top-down 2.5D "treasure hunt" game
 - short game about exploring a space, finding landmarks / clues, culminating in a "treasure"
@@ -34,6 +34,7 @@ HOMEWORK GOES BELOW HERE
     - 4+ unique landmark models (a shipwreck? a duck-shaped rock? a palm tree? a giant floating apple? be as weird as you want, just as long as it's not too simple and not too complex and you made it yourself in Maya)
     - the treasure object
 - when you replace art assets in-game, just parent the Maya models to your prototype objects, and turn off the placeholders... e.g. if you had a capsule character controller, drag your new Maya character onto the player object, then turn off the capsule's mesh renderer... there, done! do NOT remake the entire object from scratch
+- example from last semester: https://livicole.itch.io/treasurehunt
 
 ***
 add links to treasure hunt WebGL players below here:
