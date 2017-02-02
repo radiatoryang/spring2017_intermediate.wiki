@@ -93,3 +93,4 @@ UPLOAD A WEBGL PLAYER ONTO ITCH.IO AND LINK TO IT BELOW!
 * Josh: https://joshmelnick.itch.io/homework-1-intgamedev
 * Grant: https://grant-wang.itch.io/poetic-landscape
 * Ben B: https://bellob.itch.io/poetic-landscape
+* Kas: https://kghobadi.itch.io/into-the-inferno?secret=jvsCDI9ClQAVLnbARg0pGsqyXo
