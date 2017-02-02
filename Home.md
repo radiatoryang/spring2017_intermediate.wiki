@@ -30,7 +30,7 @@ HOMEWORK GOES BELOW HERE
     - a treasure script that lets us press [SPACE] near the treasure to win, with text that says "press [SPACE] to pick up treasure"... and then text changes to "you win!" after we pick up the treasure
 - when you are done prototyping with cubes/spheres, do an "art pass" and model these assets in Maya + integrate in-game
     - player model (could be a pirate ship? a person hunting for treasure? a UFO looking for cows to abduct?)
-    - 4+ unique landmark models (a shipwreck? a duck-shaped rock? a palm tree? a giant floating apple?)
+    - 4+ unique landmark models (a shipwreck? a duck-shaped rock? a palm tree? a giant floating apple? be as weird as you want, just as long as it's not too simple and not too complex and you made it yourself in Maya)
     - the treasure object
 - when you replace art assets in-game, just parent the Maya models to your prototype objects, and turn off the placeholders... e.g. if you had a capsule character controller, drag your new Maya character onto the player object, then turn off the capsule's mesh renderer... there, done! do NOT remake the entire object from scratch
 
