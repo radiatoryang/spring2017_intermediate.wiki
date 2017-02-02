@@ -18,7 +18,7 @@ HOMEWORK GOES BELOW HERE
 
 # WEEK 2 HOMEWORK, due Feb 7
 
-## journal 02: read 10PRINT ch. 10 https://github.com/radiatoryang/spring2017_intermediate/wiki/Week-02-journal,-10PRINT-ch.-10
+## journal 02: read 10PRINT ch. 10 "Introduction" https://github.com/radiatoryang/spring2017_intermediate/wiki/Week-02-journal,-10PRINT-ch.-10
 
 ## develop: a 2-5 minute "treasure hunt" game
 - short game about exploring a space, finding landmarks / clues, culminating in a "treasure"
