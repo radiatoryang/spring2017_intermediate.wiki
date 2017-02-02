@@ -22,17 +22,17 @@ HOMEWORK GOES BELOW HERE
 
 ## develop: a 2-5 minute top-down 2.5D "treasure hunt" game
 - short game about exploring a space, finding landmarks / clues, culminating in a "treasure"
-- model the following in Maya:
-    - player model (could be a pirate ship? a person hunting for treasure? a UFO looking for cows to abduct?)
-    - 4+ unique landmark models (a shipwreck? a duck-shaped rock? a palm tree? a giant floating apple?)
-    - the treasure object
 - code the following:
     - a simple character controller that lets us move around using WASD / ArrowKeys
     - a hint system that measures the distance / player position, and offers appropriate text clues, for example:
          <pre>if ( Vector3.Distance(player.position, palmTree.position) > 10f ) { uiText.text = "go West until the palm tree!"; }
          else if ( player.position.y < -30f ) { uiText.text = "you went too far south!"; }</pre>
     - a treasure script that lets us press [SPACE] near the treasure to win, with text that says "press [SPACE] to pick up treasure"... and then text changes to "you win!" after we pick up the treasure
-
+- when you are done prototyping with cubes/spheres, do an "art pass" and model these assets in Maya + integrate in-game
+    - player model (could be a pirate ship? a person hunting for treasure? a UFO looking for cows to abduct?)
+    - 4+ unique landmark models (a shipwreck? a duck-shaped rock? a palm tree? a giant floating apple?)
+    - the treasure object
+- when you replace art assets in-game, just parent the Maya models to your prototype objects, and turn off the placeholders... e.g. if you had a capsule character controller, drag your new Maya character onto the player object, then turn off the capsule's mesh renderer... there, done! do NOT remake the entire object from scratch
 ***
 ***
 
