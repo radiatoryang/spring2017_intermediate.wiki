@@ -43,7 +43,7 @@ HOMEWORK GOES BELOW HERE
 add links to treasure hunt WebGL players below here:
 
 Sam: https://srl447.itch.io/treasure-hunt-game
-Cameron: https://camerondhall.itch.io/game-dev-treasure-hunt
+*Cameron: https://camerondhall.itch.io/game-dev-treasure-hunt
 ***
 
 
