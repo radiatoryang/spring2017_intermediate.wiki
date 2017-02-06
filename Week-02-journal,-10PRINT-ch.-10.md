@@ -15,3 +15,12 @@ The 10 is a line marker.  Its primary purpose in the code is to give the GOTO co
 
 Until it is interrupted manually, 10PRINT repeatedly prints the characters '\' and '/', alternating between the two randomly.  The 1 argument tells RND() to use the current seed, so this program run on any C64 at any time will produce the same pattern.  Since the two characters printed are ASCII-encoded as 205 and 206, RND() returns a float between 0 and 1, and BASIC casts floats to ints through truncation, adding 205.5 to the result of RND() makes it so that the program alternates between \ and / with even probability.
 ***
+
+Cameron: 
+
+Software studies are focused on the goal of software, how well it meets that goal, and the means by which is accomplishes the goal. Platform studies look at the goal from a wider perspective, concerned with how to meet the goal regardless of the platform it is running on. Both are important to game development. Different platforms have different technical requirements and different platforms have different audiences which affect the games overall design choices. 
+
+The 10 used to be a commonly used line marker, which provides the GOTO command with an anchor and allows code to be looped until interruption. We no longer use it because while and for loops are far less buggy, both in syntax and logic. 
+
+RND(1) sets the program to use the current seed, allowing for the same pattern regardless of platform. It adds 205.5 so that that it prints either the / or \ character with the same probability. 
+***
