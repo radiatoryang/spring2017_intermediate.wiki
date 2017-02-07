@@ -57,3 +57,15 @@ Software Studies is a higher level of abstraction of the code that focuses on th
 The 10 in the code represents the line number of the code that will execute. They go in multiple of 10 to allow for more code to be edited in between. I would guess the reason this practice is not used today is because we've advanced past needing to use it. We can edit code and the line in which they run will adjust itself. 
 
 The program prints character 205.5 repeatedly, which actually responds to both \ and /. This is because it is exactly halfway between 205 and 206. The 1 tells the program which seed to use so it runs the same on every computer. 
+
+***
+
+Simon:
+
+Software studies attempts to think of code within a cultural context, as well as the traditions and best practices that led to the code being written the way it was. I understand platform studies to be more worried with the technical history of what the code was running on, and how that effects the way the code was written. 
+
+The 10 in the 10PRINT code is there to indicate where this line of code was within the program. The Commodore64 did not allow you to scroll up to access code you already wrote, so the line markers are there to allow a programmer to edit code they've already written, or access parts of the program that are not visible on the screen. 
+
+RND(1) makes the program pick a random number between 0 and 1, which when added to 205.5 will either result in the program displaying a \ or /. These characters are set to specific integer values, 205 and 206. BASIC always rounds down so if the RND(1) value is less than 0.5 the computer will truncate 205.5 to 205, but if the RND(1) value is greater than 0.5 it will truncate the value to 206. 
+
+***
