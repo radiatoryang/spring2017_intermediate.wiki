@@ -117,3 +117,12 @@ The 10 in the 10PRINT code provides a line number for the function. It’s used 
 
 The 10PRINT code prints either a forward slash or back slash (/ or \), then repeats. The 1 in the RND function is the max float that can randomly be chosen, so between 0 and 1. Because the number will be between 0 and 1, the number can be between 205.5 and 206.5. 205.5-206 (non-inclusive) will round down to 205 and generate the back slash when it is input into CHR$(). 206-206.5 will round down to 206, generating the forward slash, so they have an equal chance of being printed.
 
+***
+
+GRANT:
+
+Software studies takes a look at the code itself, understanding how functions and statements work together and how the code can be understood in a cultural context. Meanwhile, platform studies looks into the hardware, virtual machine, and operating systems that said code is run on.
+
+The purpose of the 10 in 10Print is meant to help space out the lines in case people wanted to add lines of code in between during program development. This was also common in writing books and magazines at the time. However, the line numbering would become problematic, especially with the RENUM extension since additional lines could ruin any meaningful or deliberate code line placement, for example, if the code needed to run at specifically line 100.
+
+The code will generate a maze of characters on the screen by taking a numerical value and printing the corresponding character, running endlessly because of the GOTO 10 statement. It will print either / or \ because of the 205.5 + RND(1), which will round to either 205 or 206 due to how floats are truncated into integers. 
