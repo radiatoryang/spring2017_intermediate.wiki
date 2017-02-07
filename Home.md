@@ -57,6 +57,7 @@ add links to treasure hunt WebGL players below here:
 * Easton: https://eastoned.itch.io/treasure-hunt
 * Simon : https://kingslime.itch.io/snail-trail-treasure-hunt
 * Julian: https://solimporta.itch.io/chuchaqui
+* Kas: https://kghobadi.itch.io/the-book-of-sands?secret=ZSsiSvGBppFKHGmKH2cOnRnYkBI
 
 ***
 
