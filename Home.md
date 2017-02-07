@@ -49,6 +49,7 @@ add links to treasure hunt WebGL players below here:
 * Molly: https://molldoll354.itch.io/penguin-treasure-hunt?secret=8OfNXpdboNmPoIbR5Ji90pd3Bk
 * Nick: https://neissa.itch.io/treasure-hunt-game
 * Ben H: https://benhaderle.itch.io/greg-the-gull
+* Turner R: https://cookietromster.itch.io/treasure-hunt?secret=8YpFsgp9IrKIeLqqYYNfJ3ZwGEI
 
 ***
 
