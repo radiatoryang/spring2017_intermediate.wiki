@@ -87,4 +87,12 @@ The 10 in 10PRINT is the line marking, a way to tell what line the code is being
 
 10PRINT prints the characters \ and / over and over again until it's stopped. 10 is the line number, PRINT tells the code to print the results to the screen when run, RND(1) produces a random number between 0-1, the number 205.5 when added to the result of RND(1) determines whether or not 205.5 will round down to 205 or round up to 206, and CHR$ then turns numerical code into ASCII, turning the result of 205.5's rounding from 205 to \ or 206 to /.
 
+***
 
+Gabe:
+
+In brief, software studies is the analysis of code and software in any context for its cultural meanings. A simple software studies analysis of any code would be to say spaces in the code, despite rendering no meaning to the computer itself, highlight the nature of code still needing human sense in its design aesthetic. Platform studies is the analysis of more abstract code constructs in terms of how they can achieve goals given the constraints and offordances of a platform context. How platforms and code mutually influence each other, to my understanding.
+
+the 10 in the 10print program is a line marker. Why it's 10 I believe is convention, normally code would be written in BASIC with line markers incrementing in 10's. Also editing controls were more constrained such that scrolling through your whole code was difficult, so referencing specifically like this made sense. We don't use markers like this today because our tools have advanced.
+
+10Print works as such. Beginning with it's line marker, it then states PRINT which outputs the argument that follows to the screen, in this case being the character on the keyboard associated with the number given inside CHR$(). In the program this number is between 205.5 and 206.5 since the RND(1) statement inside CHR$() is adding the current seed of the computer to 205.5. These numbers correspond with either \ or /, which becomes what the program outputs. the semicolon after the statement indicates it should be printed directly after the current displayed string, and the colon indicates an entirely new statement, GOTO 10, which loops the program by executing line 10, the line of the program. The reason the number is 205.5 specifically is that since RND(1) outputs a float between 0 and 1, .5 is your midpoint, therefore half of the time the result added is a number either above or below 206. Final result is a maze pattern endlessly printed to the screen and being added to.
