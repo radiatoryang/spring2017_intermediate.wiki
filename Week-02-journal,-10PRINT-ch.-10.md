@@ -106,3 +106,14 @@ Software Studies and Platform Studies fall under an umbrella of the recently nam
 Back in BASIC versions of computer coding and software development, it was common practice to leave space before and after the start of code.  The purpose of this was so that new lines of code could be inserted and added before the starting line or after.  BASIC code would not allow for changing lines of code without starting from scratch, which is why it was common practice to leave “10” and later “8” as the starting code line.  The number “10” in this code represents this line space.  We don't do this anymore because the software that we use to develop and test code has evolved to human needs.  The code is malleable until it is finally built and ported
 
 The program prints '\' or '/' depending on if the program rounds down 205.5 + 1 or 205.5 + 0 based on RND(1). (206 prints one, 205 the other.)  RND(1) chooses either 1 or 0 and adds it to the number, giving the print function its “direction.”
+
+***
+
+Tyler:
+
+Software studies focuses on functionality and processes of programs, while platform studies investigates the lower architecture on which those functions rest, such as an operating system or a hardware system. Taking the essence of these as lenses seems like it would be helpful—while we often think so much about the function of our games and how they work, we tend to forget about their platform context—what does this game engine do best? what is different about playing on a PC? what do we need to do differently to make the VR integration feel natural?
+
+The 10 in the 10PRINT code provides a line number for the function. It’s used as an easy reference for programmers to navigate their code when scrolling is limited. It seems like now we have programming environments that manage organization and line numbering better for us, and we have other ways to loop the same line of code.
+
+The 10PRINT code prints either a forward slash or back slash (/ or \), then repeats. The 1 in the RND function is the max float that can randomly be chosen, so between 0 and 1. Because the number will be between 0 and 1, the number can be between 205.5 and 206.5. 205.5-206 (non-inclusive) will round down to 205 and generate the back slash when it is input into CHR$(). 206-206.5 will round down to 206, generating the forward slash, so they have an equal chance of being printed.
+
