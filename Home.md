@@ -46,6 +46,7 @@ add links to treasure hunt WebGL players below here:
 * Cameron: https://camerondhall.itch.io/game-dev-treasure-hunt
 * Kate: https://katesmith.itch.io/martian-treasure-hunt
 * Grant: https://grant-wang.itch.io/quest-for-schwifty
+* Molly: https://molldoll354.itch.io/penguin-treasure-hunt?secret=8OfNXpdboNmPoIbR5Ji90pd3Bk
 
 ***
 
