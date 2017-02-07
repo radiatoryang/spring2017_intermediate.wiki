@@ -34,8 +34,8 @@ The difference between software studies and platform studies:
 The 10 in the 10PRINT code is the starting line number in BASIC, as most of the programs in the Commodore 64 start with line 10. Line number allow for convenient insertion of code without messing up the line numbers, and also let the programmer return to an earlier part of the program, as Commodore 64 does not allow scrollback.
 We do not use similar practices because we have scrollback functions. Bless.
 
-The 10PRINT line of code reads: 
-10 PRINT CHR$(205.5+RND(1)); : GOTO 10
+The 10PRINT line of code reads: **10 PRINT CHR$(205.5+RND(1)); : GOTO 10**
+
 The code basically prints the PETSCII characters number 205 and 206 alternately, and because of the way PETSCII is set up these two symbols also duplicate to 109 and 110 as well. The function RND (1) will return a float between 0 and 1, which will be added up to the 205.5 and rounded either up to 206 or down to 205. Both numbers are produced with equal probability, thus the pattern is drawn. 
 
 
