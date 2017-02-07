@@ -56,6 +56,7 @@ add links to treasure hunt WebGL players below here:
 * Matthew: https://miniruss.itch.io/igd-proj2
 * Easton: https://eastoned.itch.io/treasure-hunt
 * Simon : https://kingslime.itch.io/snail-trail-treasure-hunt
+* Julian: https://solimporta.itch.io/chuchaqui
 
 ***
 
