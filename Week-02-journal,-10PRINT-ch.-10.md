@@ -38,4 +38,12 @@ The 10PRINT line of code reads: **10 PRINT CHR$(205.5+RND(1)); : GOTO 10**
 
 The code basically prints the PETSCII characters number 205 and 206 alternately, and because of the way PETSCII is set up these two symbols also duplicate to 109 and 110 as well. The function RND (1) will return a float between 0 and 1, which will be added up to the 205.5 and rounded either up to 206 or down to 205. Both numbers are produced with equal probability, thus the pattern is drawn. 
 
+***
 
+Nick:
+
+Software studies as stated in the reading are more geared towards not as much the execution of code within a program but instead how the execution enfolds and how the system interprets the code across a potentially larger variety of systems.  Platform studies is about how code is executed on certain systems and how different systems will interpret the code.  This is relevant to game development because it is useful to know how the code in one system will be interpreted in another and how the code will flow from different programs.
+
+The function of the "10" in 10Print code is to represent the line numbers for each set of code such that if the programmer wishes to go back and look at certain lines or certain sections of code in increments of 10, he/she can easily do so.  We most likely do not use a similar process today since this is a very outdated method and would not lead to the greatest level of efficiency in coding as well as the lack of necessity for line numbers already integrated in lines of code.
+
+10Print works by going through lines of code line by line in increments of 10.  Each separate line has a function written right after the line number in counts of "10" and that function will determine the outcome of the line of code.  The "1" in the RND function is to produce the same output of the RND function when it is called.  The number 205.5 is thrown in there to show that all math in BASIC is done with floating point numbers and that the program simply rounds up or down. 
