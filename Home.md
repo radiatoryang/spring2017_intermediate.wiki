@@ -53,6 +53,7 @@ add links to treasure hunt WebGL players below here:
 * Tyler: https://tfinz.itch.io/this-thing-will-eat-your-heart-out
 * Josh: https://joshmelnick.itch.io/homework2
 * Duy: https://ddlamm.itch.io/treasure-game
+* Matthew: https://miniruss.itch.io/igd-proj2
 
 ***
 
