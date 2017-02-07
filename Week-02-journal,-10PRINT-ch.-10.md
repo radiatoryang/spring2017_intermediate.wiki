@@ -156,3 +156,13 @@ Software studies covers the functional and general side of code, and includes th
 The “10” in the code is the line number in BASIC programming, and it allows for additional lines to be inserted if needed, and acts as an anchor for the code to loop. We don’t use it anymore because we now have access to a scrolling full-screen editor and much more versatile methods.
 
 10Print code produces the characters “\” or “/” depending on the value returned by the function RND. The “1” is an argument plugged into the RND function, which will always produce the same result of 0.1855~, which will then be used with the floating point number 205.5 to produce either 205 or 206 through the process of truncating. Ultimately, the characters are printed out at an even probability to create a complex and deterministic maze.
+
+***
+
+Josh:
+
+Software studies is the practice of engaging with code and programming on an aesthetic and cultural level. Rather than treating code as a strictly technical, scientific artifact, it treats it as a very specific reference to the context in which it is created. Platform studies is the process of looking at hardware and how its specifics shape the development of code. For example, platform studies would deal with how the design of games made for the Atari 2600 would categorically differ from those made for the Sega Genesis. Both are relevant to game development, as the history of games follows the history of technological development. Any code written for older games must be considered in their contexts.
+
+10 is a common line marker for Basic, and is used to reference specific points in code. For example, the common "goto 10" refers to the code segment that would function as a loop. Given that all games are coded as loops to some extent, the phrase "goto 10" is an iconic phrase that evokes game development, especially before the emergence of more comprehensive tools and engines.
+
+The 1 in the code sets the boundary on the scope of what the RND function can output. In this specific code fragment, the developer wants to output one of two characters, either a '/' or a '\'. In order to do that, the code is set to output a character whose code is either 205 or 206. The base number is set to 205.5, then a random number is added to it in order to create the variance. In order to guarantee that the only two possible outputs are '/' and '\', the random function needs to be limited to outputting either a 0 or a 1, thus the 1 in the code.
