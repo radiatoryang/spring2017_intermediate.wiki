@@ -80,6 +80,7 @@ The “10” in the 10PRINT code stems from the conventional line numbering syst
 ***
 
 Molly:
+
 Software Studies, as I understand it, analyzes code, but focuses more on the cultural meanings and understanding processes involving code, rather than focusing on specific code. Platform Studies concerns itself more with the computers and operating systems and such that code runs on. This is certainly relevant to games, as we program our games with a certain understanding of the processes uses to write that code, and we program our games to run on certain pieces of hardware.
 
 The 10 in 10PRINT is the line marking, a way to tell what line the code is being written on, allowing for easy branching and editing of code in BASIC. We have easier and cleaner ways to do such things in modern code programs, so manually inserting the line number isn't necessary anymore.
