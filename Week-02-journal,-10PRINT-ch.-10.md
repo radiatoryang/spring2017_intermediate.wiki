@@ -146,3 +146,13 @@ Software studies looks at the function and processes of specific programs in ord
 10 is an identifier for that specific line of code. We do not use a similar system today because computers today have more memory and therefore we can edit full documents in realtime. Lines of code no longer need a number id to be referenced because their location is clear based on just being able to view a document.  
 
 10 PRINT decides on a random number between 0 and 1 and adds that to 205.5, which is then rounded to 205 or 206.  The computer then interprets the 205 or 206 as a forwards or backwards slash, prints it to the screen, and then does it all over again in the next available spot.  The 1 is used by the RND function to limit the scope of finding a random number between 0 and 1.  205.5 is there to ensure if RND produces a number less than .5 then it will be rounded to 205 and other wise it will rounded to 206.  205 and 206 correspond to the characters we wish to print on the screen.
+
+***
+
+Duy: 
+
+Software studies covers the functional and general side of code, and includes the study of processes, function, and form, as well as the cultural context and usage of such codes. Platform studies focuses on the underlying computational level that code uses to run. It studies the hardware, the operating system, and how the design of platforms influences the creative use of code. It’s relevant to game development, as we often have to simultaneously consider the functions and outcomes of our code as well as the execution of it.
+
+The “10” in the code is the line number in BASIC programming, and it allows for additional lines to be inserted if needed, and acts as an anchor for the code to loop. We don’t use it anymore because we now have access to a scrolling full-screen editor and much more versatile methods.
+
+10Print code produces the characters “\” or “/” depending on the value returned by the function RND. The “1” is an argument plugged into the RND function, which will always produce the same result of 0.1855~, which will then be used with the floating point number 205.5 to produce either 205 or 206 through the process of truncating. Ultimately, the characters are printed out at an even probability to create a complex and deterministic maze.
