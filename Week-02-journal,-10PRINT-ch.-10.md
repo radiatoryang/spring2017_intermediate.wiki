@@ -47,3 +47,12 @@ Software studies as stated in the reading are more geared towards not as much th
 The function of the "10" in 10Print code is to represent the line numbers for each set of code such that if the programmer wishes to go back and look at certain lines or certain sections of code in increments of 10, he/she can easily do so.  We most likely do not use a similar process today since this is a very outdated method and would not lead to the greatest level of efficiency in coding as well as the lack of necessity for line numbers already integrated in lines of code.
 
 10Print works by going through lines of code line by line in increments of 10.  Each separate line has a function written right after the line number in counts of "10" and that function will determine the outcome of the line of code.  The "1" in the RND function is to produce the same output of the RND function when it is called.  The number 205.5 is thrown in there to show that all math in BASIC is done with floating point numbers and that the program simply rounds up or down. 
+
+***
+
+Sam:
+
+Software Studies is a higher level of abstraction of the code that focuses on the function, form, and cultural context of the code. Platform studies is a lover level study focusing on the computation levels the code runs on such as operating system and platforms.
+
+The 10 in the code represents the line number of the code that will execute. They go in multiple of 10 to allow for more code to be edited in between. I would guess the reason this practice is not used today is because we've advanced past needing to use it. We can edit code and the line in which they run will adjust itself. 
+
