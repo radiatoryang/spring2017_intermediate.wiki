@@ -136,3 +136,13 @@ The difference between software and platform studies is what aspect of computing
 The "10" is a line number. At the time in BASIC, it was THE number to use ngl. It allowed programmers to access previous lines of code as there was no ability to go back in BASIC on the Commodore64. Today we are truly #blessed to have the ability to scroll through code much more efficiently and access and edit lines without needing to reference the line number of our code. It was a necessity at the time it was implemented, but an outdated method in today's context.
 
 The 10PRINT code decides “randomly”(computers can't be random amirite?) between 1 and 0 and adds that to 205.5 to discern which character(between / or \) to print. The 1 acts as the range to choose from (between 1 and 0) and the 205.5 is the value between the (205)\ and (206)/ characters.
+
+***
+
+Ben H:
+
+Software studies looks at the function and processes of specific programs in order to understand cultural context.  Platform studies looks at the machines and environments upon which programs are built in order to glean cultural insight.  This is relevant to game development because understanding the constraints of the platforms we use can help us determine the scope and impact of the software we write.
+
+10 is an identifier for that specific line of code. We do not use a similar system today because computers today have more memory and therefore we can edit full documents in realtime. Lines of code no longer need a number id to be referenced because their location is clear based on just being able to view a document.  
+
+10 PRINT decides on a random number between 0 and 1 and adds that to 205.5, which is then rounded to 205 or 206.  The computer then interprets the 205 or 206 as a forwards or backwards slash, prints it to the screen, and then does it all over again in the next available spot.  The 1 is used by the RND function to limit the scope of finding a random number between 0 and 1.  205.5 is there to ensure if RND produces a number less than .5 then it will be rounded to 205 and other wise it will rounded to 206.  205 and 206 correspond to the characters we wish to print on the screen.
