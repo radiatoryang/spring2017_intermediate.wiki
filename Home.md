@@ -54,6 +54,7 @@ add links to treasure hunt WebGL players below here:
 * Josh: https://joshmelnick.itch.io/homework2
 * Duy: https://ddlamm.itch.io/treasure-game
 * Matthew: https://miniruss.itch.io/igd-proj2
+* Easton: https://eastoned.itch.io/treasure-hunt
 
 ***
 
