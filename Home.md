@@ -51,6 +51,7 @@ add links to treasure hunt WebGL players below here:
 * Ben H: https://benhaderle.itch.io/greg-the-gull
 * Turner R: https://cookietromster.itch.io/treasure-hunt?secret=8YpFsgp9IrKIeLqqYYNfJ3ZwGEI
 * Tyler: https://tfinz.itch.io/this-thing-will-eat-your-heart-out
+* Josh: https://joshmelnick.itch.io/homework2
 
 ***
 
