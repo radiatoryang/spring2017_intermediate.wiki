@@ -126,3 +126,13 @@ Software studies takes a look at the code itself, understanding how functions an
 The purpose of the 10 in 10Print is meant to help space out the lines in case people wanted to add lines of code in between during program development. This was also common in writing books and magazines at the time. However, the line numbering would become problematic, especially with the RENUM extension since additional lines could ruin any meaningful or deliberate code line placement, for example, if the code needed to run at specifically line 100.
 
 The code will generate a maze of characters on the screen by taking a numerical value and printing the corresponding character, running endlessly because of the GOTO 10 statement. It will print either / or \ because of the 205.5 + RND(1), which will round to either 205 or 206 due to how floats are truncated into integers. 
+
+***
+
+Easton:
+
+The difference between software and platform studies is what aspect of computing each one focuses on. Software "investigates processes," meaning they look at the systems within code, but they also explore more abstract concepts related to programming such as the way the code is written and how writing code changes as culture does. Platform resides at a "lower computational level," exploring the way code runs on machines. Both are crucial concepts to game development and game design, as they serve as the foundation for not only understanding what a computer can do, but what people can do with computers.
+
+The "10" is a line number. At the time in BASIC, it was THE number to use ngl. It allowed programmers to access previous lines of code as there was no ability to go back in BASIC on the Commodore64. Today we are truly #blessed to have the ability to scroll through code much more efficiently and access and edit lines without needing to reference the line number of our code. It was a necessity at the time it was implemented, but an outdated method in today's context.
+
+The 10PRINT code decides “randomly”(computers can't be random amirite?) between 1 and 0 and adds that to 205.5 to discern which character(between / or \) to print. The 1 acts as the range to choose from (between 1 and 0) and the 205.5 is the value between the (205)\ and (206)/ characters.
