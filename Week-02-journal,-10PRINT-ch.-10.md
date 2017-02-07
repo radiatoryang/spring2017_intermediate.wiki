@@ -56,3 +56,4 @@ Software Studies is a higher level of abstraction of the code that focuses on th
 
 The 10 in the code represents the line number of the code that will execute. They go in multiple of 10 to allow for more code to be edited in between. I would guess the reason this practice is not used today is because we've advanced past needing to use it. We can edit code and the line in which they run will adjust itself. 
 
+The program prints character 205.5 repeatedly, which actually responds to both \ and /. This is because it is exactly halfway between 205 and 206. The 1 tells the program which seed to use so it runs the same on every computer. 
