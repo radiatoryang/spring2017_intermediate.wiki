@@ -166,3 +166,13 @@ Software studies is the practice of engaging with code and programming on an aes
 10 is a common line marker for Basic, and is used to reference specific points in code. For example, the common "goto 10" refers to the code segment that would function as a loop. Given that all games are coded as loops to some extent, the phrase "goto 10" is an iconic phrase that evokes game development, especially before the emergence of more comprehensive tools and engines.
 
 The 1 in the code sets the boundary on the scope of what the RND function can output. In this specific code fragment, the developer wants to output one of two characters, either a '/' or a '\'. In order to do that, the code is set to output a character whose code is either 205 or 206. The base number is set to 205.5, then a random number is added to it in order to create the variance. In order to guarantee that the only two possible outputs are '/' and '\', the random function needs to be limited to outputting either a 0 or a 1, thus the 1 in the code.
+
+***
+
+Matthew : 
+
+Software Studies studies the higher level, abstracted process of designing software -- the patterns used, the processes, and cultural context in which software is developed. It does not specifically focus on the code that is being written. Platform studies is kind of the opposite. It is the study of low level architecture and systems that software run on but does not investigate the code of software that is being run.
+
+They are definitely important to digital game development and design. As games are software that is designed, has a cultural context, and lots of debate regarding patterns and best practice, it definitely is relevant to look at software studies. Additionally as all digital games are run on some type of hardware, it is important to have some type of understanding of the system that your software is being run on and the technologies that allow for your creations.
+
+The 10 represents the line number as most code was reference by line number rather than abstract tokens that we have now. so GOTO 10 recursively calls the code on line 10. The 1 in RND returns a pseudorandom floating point number between 0 and 1. Its pseudorandom because the same sequence of numbers will appear each time a given input is entered but it appear random to the human eye. The 205.5 in addition to the pseudorandom value will round to either 205 or 206 which combined with the $CHR function returns a single ASCII character (either / or \). 
