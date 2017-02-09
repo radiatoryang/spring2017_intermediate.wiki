@@ -16,7 +16,7 @@ HOMEWORK GOES BELOW HERE
 
 # WEEK 3 HOMEWORK, due Feb 14
 
-## read 10PRINT ch. 25 "Ports"
+## read 10PRINT ch. 25 "Ports" https://github.com/radiatoryang/spring2017_intermediate/wiki/Week-03-journal,-10PRINT-ch-25
 
 ## develop: a Rube Goldberg machine
 - 7+ phases (i.e. 7 dominos = 1 phase)
