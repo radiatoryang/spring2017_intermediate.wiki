@@ -25,10 +25,10 @@ HOMEWORK GOES BELOW HERE
 - no default Unity colors (no white cubes plz)
 - let the player start it by pressing SPACE (e.g. press space to open a door, that lets a ball drop down...)
 - have some kind of "finale" / "finish" using physics triggers to detect when something falls into place, e.g. ball falls into a basket and makes the text "THE END" appear... [video tutorial on triggers](https://unity3d.com/learn/tutorials/topics/physics/colliders-triggers)
-- re: the camera, you can:
-     - (simple) use 1 static unmoving camera that's zoomed out all the way, and can see everything happen
-     - (moderate) use a sequence of cameras, and use code to enable / disable cameras
-     - (complex) choreograph 1 camera to move / rotate at certain times 
+- re: the camera, choose an implementation:
+     - (simple) use 1 static unmoving camera that's zoomed out all the way, and can see everything happen, no code
+     - (moderate) use a sequence of cameras, and use code to enable / disable cameras based on the Time.time or triggers
+     - (complex) choreograph camera(s) to move / rotate at certain times based on Time.time or triggers
 - an example: https://rahuljoshi.itch.io/rube-goldberg?secret=vU4FXNUHOUihZR0fQQm5tJMGc
 
 ## download and install GitKraken... we will learn about it next week
