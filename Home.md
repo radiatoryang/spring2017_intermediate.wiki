@@ -29,7 +29,7 @@ HOMEWORK GOES BELOW HERE
      - (simple) use 1 static unmoving camera that's zoomed out all the way, and can see everything happen
      - (moderate) use a sequence of cameras, and use code to enable / disable cameras
      - (complex) choreograph 1 camera to move / rotate at certain times 
-- an example:
+- an example: https://rahuljoshi.itch.io/rube-goldberg?secret=vU4FXNUHOUihZR0fQQm5tJMGc
 
 ## download and install GitKraken... we will learn about it next week
 
