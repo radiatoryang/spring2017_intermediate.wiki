@@ -14,6 +14,30 @@
 HOMEWORK GOES BELOW HERE
 ***
 
+# WEEK 3 HOMEWORK, due Feb 14
+
+## read 10PRINT ch. 25 "Ports"
+
+## develop: a Rube Goldberg machine
+- 7+ phases (i.e. 7 dominos = 1 phase)
+- model at least 4 things in Maya, and use Mesh Colliders on them
+- include school-appropriate background music (but OK GO is banned)
+- no default Unity colors (no white cubes plz)
+- let the player start it by pressing SPACE (e.g. press space to open a door, that lets a ball drop down...)
+- have some kind of "finale" / "finish" using physics triggers to detect when something falls into place, e.g. ball into a basket... [video tutorial on triggers](https://unity3d.com/learn/tutorials/topics/physics/colliders-triggers)
+- re: the camera, you can:
+     - (simple) use 1 static unmoving camera that's zoomed out all the way, and can see everything happen
+     - (moderate) use a sequence of cameras, and use code to enable / disable cameras
+     - (complex) choreograph 1 camera to move / rotate at certain times 
+- an example:
+
+## download and install GitKraken... we will learn about it next week
+
+
+***
+
+***
+
 # REMINDER: download, install, and activate Maya 2017 before class on Thursday
 
 # WEEK 2 HOMEWORK, due Feb 7
