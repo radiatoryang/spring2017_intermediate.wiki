@@ -116,3 +116,13 @@ A good port should ideally perform just as well as the original on the target pl
 In porting to PATH, the / and \ characters actually serve direct functions in the code as reflectors to control the flow of the code. Due to the nature of the PATH language, it thus became possible to create a 10PRINT port that produced a labyrinth pattern by literally stepping through a labyrinth in the code. Why they did this, I suppose ultimately because they can.
 
 Esoteric programming languages are any language which has a primary purpose other than being most efficient. These languages are often minimalist, and perhaps achieve some more artistic objective in the very nature of how one would go about programming with it.
+
+***
+
+Ben H: 
+
+1. A good port in game development does not merely make sure the piece of software runs on another platform.  It also takes into account and modifies the game's feel and design so that it can be as close as possible to the original intent and vision for the game.  A good port should ideally involve the original designers.
+
+2. The Apple II port of 10 PRINT has to calculate the unicode value of the character to print differently since the values are different and not consecutive in the Apple II's system.
+
+3. An esoteric programming language is one that does not have the same values of efficiency as more widely accepted languages do.  Esoteric programming languages often value a memory efficiency over human readability.  For the most part I think they as interesting experiments in language design.
