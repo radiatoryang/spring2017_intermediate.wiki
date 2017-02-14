@@ -114,7 +114,7 @@ add links to treasure hunt WebGL players below here:
 * Kas: https://kghobadi.itch.io/the-book-of-sands?secret=ZSsiSvGBppFKHGmKH2cOnRnYkBI
 * Gabe: https://spacebrogabe.itch.io/abstract-treasure-hunt?secret=GTTunpFhAE9crADAbxl6DhhgTW0
 * Snippy: https://the-snipster.itch.io/planet-treasure-hunt 
-
+* Marcus: https://mguimaraes42.itch.io/treasure-hunt?secret=dN2RrBArpjNjIxgNv2qdaI6gUA
 ***
 
 
