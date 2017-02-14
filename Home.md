@@ -67,6 +67,9 @@ add links to Goldberg WebGL players below here:
 
 *Simon: https://kingslime.itch.io/rube-goldberg
 
+*Snippy (IN HORRIBLE BURNING PROGRESS): https://the-snipster.itch.io/rube-goldberg-in-progress
+
+
 ***
 
 
