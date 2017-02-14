@@ -79,3 +79,13 @@ Esoteric languages are created by bored programmers who want to show off--or, as
 
 ***
 
+Tyler:
+1. A good port in game development would usually be something that maintains the essence of the original—the feel of playing that game. Alternatively, programmers porting a game to a new system might take artistic license and potentially improve upon the original. Through the lens of translation, this is a bit icky and devalues the integrity of an original; however, it begs the question whether or not we see developers of the original as auteurs of something that needs to be maintained or as creators of work to be remixed.
+
+2. In Perl, the authors specified that the program should use Unicode characters to allow it to implement the slashes that cover the entire allotted pixel height. The output was closer to the “maze” property of the original and is aesthetically more pleasing than disconnected lines.
+
+3. Esoteric programming languages are minimal or non-standard languages that exist to look at the coding practice itself. They might strive for a certain look or complicate our ideas of complexity in coding.
+
+***
+
+
