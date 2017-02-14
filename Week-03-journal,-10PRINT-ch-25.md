@@ -96,3 +96,13 @@ Josh:
 2. The port of 10Print made modifications to the way that the unicode slashes are spaced along the line, in order to more accurately replicate the original look. While it could have been a valid porting decision not to make this specification, in doing so, they were able to preserve more of what made the original program what it was. The fact that this decision is not strictly a positive one (it is probably more neutral, on the whole) is irrelevant to the fact that it is preservationally valuable.
 
 3. Esoteric programming languages are languages whose creational intent isn't necessarily to be a more efficient means of writing code. For example, Ramsey Nasser's قلب, which was developed as the first programming language whose code is written using Arabic characters. This project serves a lot of political and philosophical purposes, more so than attempting to replace any more common language in daily use.
+
+***
+
+Molly:
+
+1. A good port would be one that accurately and effectively translates code designed for one piece of hardware to a different piece of hardware. For example, the game should ideally feel the same even if the kind of controller changes. I think there's a difference, however, between a port and something like a remaster. Remasters are technically ports, but are usually more focused on delivering an improved version of a game than simply moving it to a different platform.
+
+2. When porting 10PRINT to the Apple II, they had to change the code to use the slash and backslash characters instead of the PETSCII diagonal line characters, since those characters don't exist in Apple II.
+
+3. Esoteric programming languages don't really make sense but push code to its more bizarre extremes in order to view code in different ways, usually artistically and/or aesthetically.
