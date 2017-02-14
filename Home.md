@@ -45,6 +45,8 @@ add links to Goldberg WebGL players below here:
 
 *Nick: https://neissa.itch.io/rube-goldberg-machine
 
+*Kate: https://katesmith.itch.io/steampunk-rube-goldberg-machine
+
 ***
 
 
