@@ -154,3 +154,13 @@ Duy:
 2. For porting 10PRINT to Apple II, because Apple II doesn’t have the diagonal-line characters, slash and backslash characters are used instead, which have the ASCII value of 47 and 92 instead of 255 and 256. Therefore, the math involved is quite different. A float between 0 and less than 2 is generated through (RND(1)*2), that value is truncated down to either 0 or 1 through INT, and then that value will multiply by 45 and add 47, and the end result is either 47 or 92, which will produce the same result as the original 10PRINT.
 
 3. Esoteric programming languages are new, inventive, and sometimes “weird” languages that works and looks differently, in order to test the limits of programming. Examples of this type include PATH and Piet. These languages are used to essentially achieve a similar set of results but with a different approach, be it minimalism or universality.
+
+***
+
+Sam: 
+
+1. A good port of a game would be able to run correctly across all consoles. The correct sacrifices might need to be made to adjust to different hardware, so a good port would try to compensate for various hardware. A port must be able to run well no matter the hardware. 
+
+2. For the Unicode Perl port of 10PRINT uses 9585 and 9586 to account for PETSCII characters.
+
+3. Esoteric Programming Languages are intentionally confusing to explore the limits of programming languages.    
