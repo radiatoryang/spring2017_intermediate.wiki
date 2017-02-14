@@ -50,6 +50,8 @@ add links to Goldberg WebGL players below here:
 *Sam: https://srl447.itch.io/rubegoldberg
 
 *Ben H: https://benhaderle.itch.io/rube-goldberg?secret=btvekCwys2cahxp0bYuuJAPw
+
+*Easton: https://eastoned.itch.io/rube-goldberg
 ***
 
 
