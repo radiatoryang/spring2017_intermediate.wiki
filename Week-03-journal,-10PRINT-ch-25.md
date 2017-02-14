@@ -38,3 +38,13 @@ Nick
 3.Esoteric programming languages are those that involve some of coding's more aesthetic properties.  They exist such that programmers can pay special attention to the aesthetics of their code instead of other values.
        
 ***
+
+Simon
+
+1. A good port, in the context of game development, is when a game is playable in a state that feels like the original version, or in some cases feels closer to the intention of the original development staff. One example would be Space Invaders, as the original version's hardware was what caused the game to speed up upon enemies dying. A good port would keep this feature intact, despite it arising from a bug in the original hardware. 
+
+2. The Color Computer used the RND function differently, so in order to port 10PRINT to Color BASIC the authors had to input a different seed into the RND function to replicate the function of the original program. 
+
+3. Esoteric programming languages highlight the aesthetic qualities within code, and try and push programming language design to the extremes. Brainfuck looks really interesting, and I'm curious to see which 7 functions they chose to include. 
+
+***
