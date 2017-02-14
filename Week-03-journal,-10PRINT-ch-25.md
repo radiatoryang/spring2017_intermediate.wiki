@@ -56,3 +56,17 @@ Turner
 2. Because of the lack of a universal slash character on different computers, when the Perl was ported, it used two new characters to better create the maze on screen.  The new characters were the PETSCII, Unicode, 9585 and 9586. Because of this change, the maze design appeared differently on screen as the lines became more "solid" on the platform, amplifying the effect of the original maze design.
 
 3. Esoteric code is an uncanny collision of artistic expression and technology.  The codes themselves are not very practical (which is why they are unknown and unused).  However, they have the ability to be quirky, weird, or abstract.  One such language is "Piet" which uses bitmaps making the code look like abstract art.
+
+***
+
+Kate Smith
+
+A “good” port in game development is generally held to be one that keeps to the same feel as the original game. Though through porting, controls and graphics may change, a “good” port does its best to evoke the same feel as the original.
+
+In their port of 10PRINT to the Apple II, the programmers had to go through a more elaborate mathematical process in order to determine which character to use, ‘/’ or ‘\’ since the characters they needed to use on that system were not adjacent in ASCII values. They had to get a random float of a minimum of 0 and smaller than 2, which was then converted to 0 or 1. Next the value was multiplied by 45 and 47 was added so that the end selection is either the number 47 or 92, the ASCII values for the slash and backslash characters.
+
+Esoteric programming languages are made to not be understood. They are artistic and designed to explore the artistic side of expression through programming.
+
+***
+
+
