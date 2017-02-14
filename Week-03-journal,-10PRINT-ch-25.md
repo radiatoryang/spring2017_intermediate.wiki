@@ -18,5 +18,12 @@ GRANT:
 ***
 
 ***
-      
+Matthew
+
+1. A good port maintains the integrity of the original code. It is up to the programmer to determine what gives it its integrity originally which will always be a biased response. It could be the readability, the functionality, the aesthetic outcome, the interface, the usability, etc. The phrase it “is dependent on the dissolution 
+of the translator’s ego: an absolute humility toward the [code]" was a good way to put it.
+
+2. One change they had to make was the characters to use since the same slash character was not available on all platforms. The Perl code they used to exhibit the effect other characters made on the program was substantial. Not only did it drastically change the aesthetic output, it also greatly affected the way the code was written and it's aesthetics/readability.
+
+3. Esoteric Programming Languages are used to explore the limits of programming languages, their design, and the ability to express through the language itself and not necessarily its output. They can be artistic in and of themselves.
            
