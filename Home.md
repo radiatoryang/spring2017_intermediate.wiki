@@ -52,6 +52,9 @@ add links to Goldberg WebGL players below here:
 *Ben H: https://benhaderle.itch.io/rube-goldberg?secret=btvekCwys2cahxp0bYuuJAPw
 
 *Easton: https://eastoned.itch.io/rube-goldberg
+
+*Marcus: https://mguimaraes42.itch.io/rube-goldbyrne?secret=ZoT5P0nhQtprPTUF202P81QmVw
+
 ***
 
 
@@ -120,6 +123,7 @@ add links to treasure hunt WebGL players below here:
 * Gabe: https://spacebrogabe.itch.io/abstract-treasure-hunt?secret=GTTunpFhAE9crADAbxl6DhhgTW0
 * Snippy: https://the-snipster.itch.io/planet-treasure-hunt 
 * Marcus: https://mguimaraes42.itch.io/treasure-hunt?secret=dN2RrBArpjNjIxgNv2qdaI6gUA
+
 ***
 
 
