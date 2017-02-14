@@ -69,6 +69,7 @@ add links to Goldberg WebGL players below here:
 
 *Snippy (IN HORRIBLE BURNING PROGRESS): https://the-snipster.itch.io/rube-goldberg-in-progress
 
+*Julian: https://solimporta.itch.io/floe?secret=2RENtoZNb0DWslXlH5RAD51E
 
 ***
 
