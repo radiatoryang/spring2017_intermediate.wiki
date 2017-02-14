@@ -57,6 +57,8 @@ add links to Goldberg WebGL players below here:
 
 *Tyler: https://tfinz.itch.io/rube-goldfish
 
+* Cameron: https://camerondhall.itch.io/game-dev-rude-goldberg
+
 ***
 
 
