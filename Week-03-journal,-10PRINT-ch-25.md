@@ -89,4 +89,10 @@ Tyler:
 
 ***
 
+Josh:
 
+1. A good port is one that, rather than replicating the code of the original work in a different context, recreates the substance as precisely as possible. While originals are certainly flawed, their flaws are worth preservation. In the context of videogame archival especially, a good port actively seeks to maintain all of the properties and feel of the original game.
+
+2. The port of 10Print made modifications to the way that the unicode slashes are spaced along the line, in order to more accurately replicate the original look. While it could have been a valid porting decision not to make this specification, in doing so, they were able to preserve more of what made the original program what it was. The fact that this decision is not strictly a positive one (it is probably more neutral, on the whole) is irrelevant to the fact that it is preservationally valuable.
+
+3. Esoteric programming languages are languages whose creational intent isn't necessarily to be a more efficient means of writing code. For example, Ramsey Nasser's قلب, which was developed as the first programming language whose code is written using Arabic characters. This project serves a lot of political and philosophical purposes, more so than attempting to replace any more common language in daily use.
