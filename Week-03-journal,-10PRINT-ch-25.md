@@ -36,4 +36,5 @@ Nick
 2.One change made from 10Print to a separate platform was the change in usage of character 9585 and 9586.  These two characters were also diagonal lines that were adjacent to one another similar to the characters on the Commodore 64.  Thus were also capable of producing the maze but with a far greater aesthetic look to it since they could completely encapsulate one another to give off the look of a "close" gap.
 
 3.Esoteric programming languages are those that involve some of coding's more aesthetic properties.  They exist such that programmers can pay special attention to the aesthetics of their code instead of other values.
-           
+       
+***
