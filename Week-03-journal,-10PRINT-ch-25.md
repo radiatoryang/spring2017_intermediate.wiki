@@ -135,3 +135,12 @@ Ben H:
 
 3. Esoteric programming languages are focused on the aesthetic of the code instead of the output. These languages are usually minimalist either in function or syntax. For example, PATH isn’t able to do much of anything, but the chaotic output serves as a demonstration of the code’s aesthetic. PATH is a useful example of why code is in fact text. 
 
+***
+
+Easton:
+
+1. According to 10PRINT, a good game port preserves the characteristics of the original source and effectively translates them to their new platform. To port a game effectively, the person responsible has to thoroughly understand what features of the program are significant to be conveyed through this new medium.
+
+2. To port 10PRINT to the Apple II, the programmers had to change the characters from the diagonal lines to the forward and backslash characters. The problem with these characters was the weren’t adjacent in their code values. So instead of randomly adding 1 or 0, the program instead randomly multiplies by 45 (which results in 0 or 45 b/c the original value was 0 and 1) and then adds 47 to it, resulting in 47 or 92(the codes for the forward and backslash).
+
+3. An esoteric programming language(also known as “weird languages”) is ~aesthetic~ code. Well, they also mostly try to subvert the standard conventions of computing syntax by developing their own entire design. Ultimately they aim to push the limits of computers and how we perceive our interaction and utility of them.
