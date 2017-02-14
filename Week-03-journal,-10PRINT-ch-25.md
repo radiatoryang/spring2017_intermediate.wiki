@@ -144,3 +144,13 @@ Easton:
 2. To port 10PRINT to the Apple II, the programmers had to change the characters from the diagonal lines to the forward and backslash characters. The problem with these characters was the weren’t adjacent in their code values. So instead of randomly adding 1 or 0, the program instead randomly multiplies by 45 (which results in 0 or 45 b/c the original value was 0 and 1) and then adds 47 to it, resulting in 47 or 92(the codes for the forward and backslash).
 
 3. An esoteric programming language(also known as “weird languages”) is ~aesthetic~ code. Well, they also mostly try to subvert the standard conventions of computing syntax by developing their own entire design. Ultimately they aim to push the limits of computers and how we perceive our interaction and utility of them.
+
+***
+
+Duy:
+
+1. A good port in game development should have a few key qualities. First, and most importantly, it should be able to keep the game’s functionality. It should be playable and retain all the key gameplay functions when being ported to a different platform. Then, the port should have other important qualities like a usable interface, or the underlying programming to highlight the designer’s creativity for the game.
+
+2. For porting 10PRINT to Apple II, because Apple II doesn’t have the diagonal-line characters, slash and backslash characters are used instead, which have the ASCII value of 47 and 92 instead of 255 and 256. Therefore, the math involved is quite different. A float between 0 and less than 2 is generated through (RND(1)*2), that value is truncated down to either 0 or 1 through INT, and then that value will multiply by 45 and add 47, and the end result is either 47 or 92, which will produce the same result as the original 10PRINT.
+
+3.Esoteric programming languages are new, inventive, and sometimes “weird” languages that works and looks differently, in order to test the limits of programming. Examples of this type include PATH and Piet. These languages are used to essentially achieve a similar set of results but with a different approach, be it minimalism or universality.
