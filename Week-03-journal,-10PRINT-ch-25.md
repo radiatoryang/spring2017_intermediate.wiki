@@ -106,3 +106,13 @@ Molly:
 2. When porting 10PRINT to the Apple II, they had to change the code to use the slash and backslash characters instead of the PETSCII diagonal line characters, since those characters don't exist in Apple II.
 
 3. Esoteric programming languages don't really make sense but push code to its more bizarre extremes in order to view code in different ways, usually artistically and/or aesthetically.
+
+***
+
+Gabe:
+
+A good port should ideally perform just as well as the original on the target platform, as well as feel properly adapted for any changes in hardware or control scheme the port might have required. If the port is the same or better experience as the original, it did a good job.
+
+In porting to PATH, the / and \ characters actually serve direct functions in the code as reflectors to control the flow of the code. Due to the nature of the PATH language, it thus became possible to create a 10PRINT port that produced a labyrinth pattern by literally stepping through a labyrinth in the code. Why they did this, I suppose ultimately because they can.
+
+Esoteric programming languages are any language which has a primary purpose other than being most efficient. These languages are often minimalist, and perhaps achieve some more artistic objective in the very nature of how one would go about programming with it.
