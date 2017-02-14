@@ -69,4 +69,13 @@ Esoteric programming languages are made to not be understood. They are artistic 
 
 ***
 
+MARCUS:
+
+A good port in game dev -- This is a really tricky question isn't it?  It plays at a tension in what games are viewed as--are they art, or are they consumer products?  If they're art, they shouldn't be changed as to preserve the art's history; if they're products, then they ought to be changed frequently as to give the consumers the best version of the product possible.  In practice, many games do take port time as an opportunity to upgrade or add features, so what does that say about the state of the medium as a whole?
+
+When they moved from a PETSCII language to ASCII languages, the characters they needed to alternate between were no longer adjacent on the table.  Therefore, they needed to change the way randomness was treated within the program.
+
+Esoteric languages are created by bored programmers who want to show off--or, as the book puts it: Esoteric languages are created to eschew typical values like readability, expressiveness, or usability in favor of less common values.  They include languages such as Brainfuck and PATH, which both project programming ideas onto 1-dimensional and 2-dimensional space, respectively.
+
+***
 
