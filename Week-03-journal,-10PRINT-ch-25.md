@@ -26,4 +26,14 @@ of the translator’s ego: an absolute humility toward the [code]" was a good wa
 2. One change they had to make was the characters to use since the same slash character was not available on all platforms. The Perl code they used to exhibit the effect other characters made on the program was substantial. Not only did it drastically change the aesthetic output, it also greatly affected the way the code was written and it's aesthetics/readability.
 
 3. Esoteric Programming Languages are used to explore the limits of programming languages, their design, and the ability to express through the language itself and not necessarily its output. They can be artistic in and of themselves.
+***
+
+***
+Nick
+
+1. A "good" port in terms of game development is when a game's central focus and concepts are retained accurately throughout the entire program.  A good port is one that can fluidly and efficiently transfer all means of aesthetics, controls, and interface that the player will be receiving on the other end in a near identical fashion that they would experience on the original platform.
+
+2.One change made from 10Print to a separate platform was the change in usage of character 9585 and 9586.  These two characters were also diagonal lines that were adjacent to one another similar to the characters on the Commodore 64.  Thus were also capable of producing the maze but with a far greater aesthetic look to it since they could completely encapsulate one another to give off the look of a "close" gap.
+
+3.Esoteric programming languages are those that involve some of coding's more aesthetic properties.  They exist such that programmers can pay special attention to the aesthetics of their code instead of other values.
            
