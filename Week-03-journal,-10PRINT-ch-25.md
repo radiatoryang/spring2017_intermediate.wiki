@@ -126,3 +126,12 @@ Ben H:
 2. The Apple II port of 10 PRINT has to calculate the unicode value of the character to print differently since the values are different and not consecutive in the Apple II's system.
 
 3. An esoteric programming language is one that does not have the same values of efficiency as more widely accepted languages do.  Esoteric programming languages often value a memory efficiency over human readability.  For the most part I think they as interesting experiments in language design.
+
+***
+
+1. A good port for a game requires the developers to select appropriate input schemes, focusing on usability and not mirroring the controls. For example, porting a game from a controller to a mobile app would involve defining what makes the controls intuitive on a controller and how they can adapt those principles to mobile. A good port as maintains the same or better graphical quality and aesthetic design. The code for a port should be well optimized for the new platform.
+
+2. When they ported 10print to Perl they chose to use the Unicode characters 9585 and 9586 to replace the original Apple II slashes. The new characters extended far enough to eliminate the gap. This made the result look more like an actual maze. 
+
+3. Esoteric programming languages are focused on the aesthetic of the code instead of the output. These languages are usually minimalist either in function or syntax. For example, PATH isn’t able to do much of anything, but the chaotic output serves as a demonstration of the code’s aesthetic. PATH is a useful example of why code is in fact text. 
+
