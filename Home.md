@@ -43,6 +43,8 @@ add links to Goldberg WebGL players below here:
 
 *Matthew: https://miniruss.itch.io/rubegoldberg
 
+*Nick: https://neissa.itch.io/rube-goldberg-machine
+
 ***
 
 
