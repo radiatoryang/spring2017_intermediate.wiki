@@ -48,3 +48,11 @@ Simon
 3. Esoteric programming languages highlight the aesthetic qualities within code, and try and push programming language design to the extremes. Brainfuck looks really interesting, and I'm curious to see which 7 functions they chose to include. 
 
 ***
+
+Turner
+
+1. A good port retains the mechanics and rules of the game while modifying the art (through texture resolution and polygon changes) and the code, to best run on a new system swiftly and efficiently.  The reading mainly focuses on the coding aspect and translation of it, however, the ultimate goal of all ports remains the same: a copy of the original gameplay experience.
+
+2. Because of the lack of a universal slash character on different computers, when the Perl was ported, it used two new characters to better create the maze on screen.  The new characters were the PETSCII, Unicode, 9585 and 9586. Because of this change, the maze design appeared differently on screen as the lines became more "solid" on the platform, amplifying the effect of the original maze design.
+
+3. Esoteric code is an uncanny collision of artistic expression and technology.  The codes themselves are not very practical (which is why they are unknown and unused).  However, they have the ability to be quirky, weird, or abstract.  One such language is "Piet" which uses bitmaps making the code look like abstract art.
