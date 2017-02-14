@@ -65,6 +65,8 @@ add links to Goldberg WebGL players below here:
 
 *Duy: https://ddlamm.itch.io/rube-goldberg-machine
 
+*Simon: https://kingslime.itch.io/rube-goldberg
+
 ***
 
 
