@@ -73,6 +73,8 @@ add links to Goldberg WebGL players below here:
 
 *Gabe: https://spacebrogabe.itch.io/darudegoldberg?secret=DeoczOiBgTtXEDOmHXt6EQjE60
 
+*Kas: https://kghobadi.itch.io/rube-goldberg-spacelaunch
+
 ***
 
 
