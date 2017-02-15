@@ -179,3 +179,9 @@ Snippy
 - what qualities make for a "good" port in game development?
 - describe one change the authors made to port 10PRINT to a different platform, and why they did that
 - what is an esoteric programming language? why do they exist? 
+
+***
+Kas:
+1. A good port manages to be both faithful to the original game by maintaining its feel and specific platform-related features. At the same time as preserving the game, it should also be adapting to the new hardware with improvements wherever needed (such as graphical updates or fixes to unnecessary bugs). 
+2. By porting from PETSCII to ASCII, the slash character was lost in the process. This meant that in the Perl version, the new line characters changed the spacing and created a different looking version of 10PRINT.
+3. Esoteric Programming Languages strive to create a more expressive environment for the user to communicate through code. Many of them are more visually and aesthetically oriented than their more practical counterparts. For example, the Shakespeare programming language allows the user to construct code in the guise of a Shakespeare play. 
