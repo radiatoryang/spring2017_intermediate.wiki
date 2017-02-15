@@ -71,6 +71,8 @@ add links to Goldberg WebGL players below here:
 
 *Julian: https://solimporta.itch.io/floe?secret=2RENtoZNb0DWslXlH5RAD51E
 
+*Gabe: https://spacebrogabe.itch.io/darudegoldberg?secret=DeoczOiBgTtXEDOmHXt6EQjE60
+
 ***
 
 
