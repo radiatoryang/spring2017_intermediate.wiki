@@ -11,8 +11,9 @@
 5. ... then copy the "Secret Link" URL at the top and paste it into the wiki for homework (or, set your game to "Public")
 
 ***
+
 HOMEWORK GOES BELOW HERE
-***'
+***
 
 ## FOR THURSDAY, FEB 16:
 - download, install, and activate GitKraken
