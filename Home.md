@@ -12,6 +12,28 @@
 
 ***
 HOMEWORK GOES BELOW HERE
+***'
+
+## FOR THURSDAY, FEB 16:
+- download, install, and activate GitKraken
+- think of an idea for your midterm project, be able to answer:
+	- who is the character?
+	- what is the interaction / mechanics?
+	- where is this game set / what's the game world?
+
+# MIDTERM PROJECT
+- individually, make a short small AUTOBIOGRAPHICAL game
+- banned things: military, comics, anime, fantasy, sci-fi, no licensed IP
+- character-based game (move a character around in a world)
+- in Maya: 
+    - make 1+ "player character assets"
+    - make 1+ "environment assets"
+    - make 1+ "gameplay objects / powerup"
+- code most of it yourself, don't use Unity Standard Assets
+- regularly update your GitHub repo throughout development
+
+
+***
 ***
 
 # WEEK 3 HOMEWORK, due Feb 14
