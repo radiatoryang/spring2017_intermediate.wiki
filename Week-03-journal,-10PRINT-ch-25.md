@@ -175,7 +175,7 @@ Snippy
 
 2. For the TRS-80, the authors used RND(0) instead of RND(1). That's because the RND command in the TRS-80 takes a random number between 1 and the argument X. So basically it's RND(X) (1-X) instead of RND(1) (0-1). If the authors kept it as RND(1) to be faithful to the original, it would just return 1 as a result, and (pseudo)randomness is no longer possible to create the pattern.
 
-3. Esoteric Programming Languages are created to explore the limits of programming language. 
+3. Esoteric Programming Languages are created to explore the limits of programming language, at the price of efficiency and clarity.
 - what qualities make for a "good" port in game development?
 - describe one change the authors made to port 10PRINT to a different platform, and why they did that
 - what is an esoteric programming language? why do they exist? 
