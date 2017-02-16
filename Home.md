@@ -15,12 +15,18 @@
 HOMEWORK GOES BELOW HERE
 ***
 
-## FOR THURSDAY, FEB 16:
-- download, install, and activate GitKraken
-- think of an idea for your midterm project, be able to answer:
-	- who is the character?
-	- what is the interaction / mechanics?
-	- where is this game set / what's the game world?
+# WEEK 4 homework, due Feb 21
+- prototype your midterm project, have progress to show... next Thursday, we will do playtests
+
+***
+add links to your github midterm repos below
+***
+
+
+
+
+
+***
 
 # MIDTERM PROJECT
 - individually, make a short small 2-5 minute AUTOBIOGRAPHICAL game
