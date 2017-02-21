@@ -37,6 +37,8 @@ Julian: https://github.com/juliancorderod/midterm
 
 Ben H: https://github.com/benhaderle/Midterm
 
+Kate Smith: https://github.com/katesuzannah/IntermediateDevMidterm
+
 
 ***
 
