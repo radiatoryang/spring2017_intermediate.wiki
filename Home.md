@@ -22,6 +22,7 @@ HOMEWORK GOES BELOW HERE
 add links to your github midterm repos below
 ***
 Sam: https://github.com/srl447/MidtermProject_IntermediateGameDev
+Nick: https://github.com/NNeissa/Midterm-Project.git
 
 
 
