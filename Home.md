@@ -42,6 +42,8 @@ Kate Smith: https://github.com/katesuzannah/IntermediateDevMidterm
 Josh: https://github.com/joshez/MidtermTrainRide
 
 Easton: https://github.com/eastoned/GameDevMidterm
+
+Kas: https://github.com/kghobadi/game_dev_midterm
 ***
 
 # MIDTERM PROJECT
