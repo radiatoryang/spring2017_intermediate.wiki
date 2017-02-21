@@ -44,6 +44,8 @@ Josh: https://github.com/joshez/MidtermTrainRide
 Easton: https://github.com/eastoned/GameDevMidterm
 
 Kas: https://github.com/kghobadi/game_dev_midterm
+
+Ben B: https://github.com/BBello1/game_dev_midterm
 ***
 
 # MIDTERM PROJECT
