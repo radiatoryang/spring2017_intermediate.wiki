@@ -48,6 +48,8 @@ Kas: https://github.com/kghobadi/game_dev_midterm
 Ben B: https://github.com/BBello1/game_dev_midterm
 
 Duy: https://github.com/duylam2/gamedev_midterm
+
+Tyler: https://github.com/tylerfinley/midterm_project
 ***
 
 # MIDTERM PROJECT
