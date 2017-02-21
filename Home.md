@@ -39,6 +39,8 @@ Ben H: https://github.com/benhaderle/Midterm
 
 Kate Smith: https://github.com/katesuzannah/IntermediateDevMidterm
 
+Josh: https://github.com/joshez/MidtermTrainRide
+
 
 ***
 
