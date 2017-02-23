@@ -53,6 +53,8 @@ Tyler: https://github.com/tylerfinley/midterm_project
 
 Snippy: https://github.com/TheSnipster/Midterm-Game
 
+Molly: https://github.com/molldoll354/walkWithMom
+
 ***
 
 # MIDTERM PROJECT
