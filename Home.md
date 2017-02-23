@@ -50,6 +50,9 @@ Ben B: https://github.com/BBello1/game_dev-actual-midterm
 Duy: https://github.com/duylam2/gamedev_midterm
 
 Tyler: https://github.com/tylerfinley/midterm_project
+
+Snippy: https://github.com/TheSnipster/Midterm-Game
+
 ***
 
 # MIDTERM PROJECT
