@@ -45,7 +45,7 @@ Easton: https://github.com/eastoned/GameDevMidterm
 
 Kas: https://github.com/kghobadi/game_dev_midterm
 
-Ben B: https://github.com/BBello1/game_dev_midterm
+Ben B: https://github.com/BBello1/game_dev-actual-midterm
 
 Duy: https://github.com/duylam2/gamedev_midterm
 
