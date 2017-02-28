@@ -70,6 +70,7 @@ Molly: https://github.com/molldoll354/walkWithMom
 
 Marcus: https://github.com/mzguimaraes/InterDev_midterm
 
+Grant: https://github.com/grantwang96/MidtermProject
 ***
 
 # MIDTERM PROJECT
