@@ -14,6 +14,27 @@
 HOMEWORK GOES BELOW HERE
 ***
 
+# WEEK 6 HOMEWORK
+
+### iterate on your midterm project
+- start some kind of art pass, art-pass gameplay critical objects first
+- your game should be, like, super playable for Tuesday
+	- we should be able to reach an outcome
+	- controls should be clear (maybe add instructions?)
+	- someone should be able to successfully play with you being there, telling them how to play
+- it's OK to cut features / mechanics!! MAKE YOUR LIFE EASIER!!
+- test-build out to WebGL and see if your game works in WebGL?
+
+### deliverable due on Monday, March 13th
+- (functional!!!) WebGL player
+- 3 paragraph writeup should be on your WebGL page... "post-partrum" / post-mortems
+	- 1: what the game is? what's the concept?
+	- 2: what were your problems/successes during development? what were your solutions or workarounds, if any?
+	- 3: if you had more time, what else would you do? how would you take this project further?
+
+***
+***
+
 # WEEK 5 HOMEWORK, due Feb 28
 
 ## iterate on your midterm project
