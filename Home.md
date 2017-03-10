@@ -26,7 +26,7 @@ HOMEWORK GOES BELOW HERE
 ***
 add links to your midterm pages below here (+ link to your github repo)
 ***
-*Cameron- Pumping in the Bathroom: https://camerondhall.itch.io/game-dev-pumping-in-the-bathroom & https://github.com/CamDHall/GameDev_Midterm_PumpPuzzle
+* Cameron- Pumping in the Bathroom: https://camerondhall.itch.io/game-dev-pumping-in-the-bathroom & https://github.com/CamDHall/GameDev_Midterm_PumpPuzzle
 
 
 
