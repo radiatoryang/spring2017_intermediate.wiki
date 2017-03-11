@@ -28,6 +28,8 @@ add links to your midterm pages below here (+ link to your github repo)
 ***
 * Cameron- Pumping in the Bathroom: https://camerondhall.itch.io/game-dev-pumping-in-the-bathroom & https://github.com/CamDHall/GameDev_Midterm_PumpPuzzle
 
+* Matthew - The Night Shift : https://miniruss.itch.io/igd-midterm & https://github.com/mcr431/IGD_Midterm
+
 
 
 
