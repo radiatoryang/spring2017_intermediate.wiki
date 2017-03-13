@@ -34,7 +34,7 @@ add links to your midterm pages below here (+ link to your github repo)
 
 * Tyler - Train Vom: https://tfinz.itch.io/train-vom & https://github.com/tylerfinley/midterm_project
 
-
+* Ben H - A Game About Injury: https://benhaderle.itch.io/a-game-about-injury + https://github.com/benhaderle/Midterm
 
 ***
 
