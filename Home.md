@@ -40,6 +40,8 @@ add links to your midterm pages below here (+ link to your github repo)
 
 * Molly - A Walk With Mom: https://mollyweaver.itch.io/a-walk-with-mom & https://github.com/molldoll354/walkWithMom
 
+* Grant - High School's Greatest Assassin: https://grant-wang.itch.io/intermediategamedevmidterm & https://github.com/grantwang96/MidtermProject.git
+
 ***
 
 # WEEK 6 HOMEWORK
