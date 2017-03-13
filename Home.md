@@ -30,6 +30,8 @@ add links to your midterm pages below here (+ link to your github repo)
 
 * Matthew - The Night Shift : https://miniruss.itch.io/igd-midterm & https://github.com/mcr431/IGD_Midterm
 
+* Kas - The Hall of Mirrors: https://kghobadi.itch.io/the-hall-of-mirrors & https://github.com/kghobadi/game_dev_midterm 
+
 
 
 
