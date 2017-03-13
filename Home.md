@@ -32,8 +32,7 @@ add links to your midterm pages below here (+ link to your github repo)
 
 * Kas - The Hall of Mirrors: https://kghobadi.itch.io/the-hall-of-mirrors & https://github.com/kghobadi/game_dev_midterm 
 
-
-
+* Tyler - Train Vom: https://tfinz.itch.io/train-vom & https://github.com/tylerfinley/midterm_project
 
 
 
