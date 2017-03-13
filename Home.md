@@ -42,6 +42,8 @@ add links to your midterm pages below here (+ link to your github repo)
 
 * Grant - High School's Greatest Assassin: https://grant-wang.itch.io/intermediategamedevmidterm & https://github.com/grantwang96/MidtermProject.git
 
+* Kate - The Competition: https://katesmith.itch.io/the-competition & https://github.com/katesuzannah/IntermediateDevMidterm
+
 ***
 
 # WEEK 6 HOMEWORK
