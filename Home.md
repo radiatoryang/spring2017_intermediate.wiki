@@ -48,6 +48,8 @@ add links to your midterm pages below here (+ link to your github repo)
 
 * Josh - North/South: https://joshmelnick.itch.io/northsouth & https://github.com/joshez/MidtermTrainRide
 
+* Sam - Windows: https://srl447.itch.io/windows & https://github.com/srl447/SecondMidtermRepo
+
 
 ***
 
