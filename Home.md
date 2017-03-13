@@ -44,6 +44,9 @@ add links to your midterm pages below here (+ link to your github repo)
 
 * Kate - The Competition: https://katesmith.itch.io/the-competition & https://github.com/katesuzannah/IntermediateDevMidterm
 
+* Snippy - Baking Simulator: https://github.com/TheSnipster/Midterm-Game
+
+
 ***
 
 # WEEK 6 HOMEWORK
