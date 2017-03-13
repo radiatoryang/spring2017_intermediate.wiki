@@ -38,6 +38,8 @@ add links to your midterm pages below here (+ link to your github repo)
 
 * Nick - House Sneak: https://neissa.itch.io/house-sneak & https://github.com/NNeissa/Midterm-Project
 
+* Molly - A Walk With Mom: https://mollyweaver.itch.io/a-walk-with-mom & https://github.com/molldoll354/walkWithMom
+
 ***
 
 # WEEK 6 HOMEWORK
