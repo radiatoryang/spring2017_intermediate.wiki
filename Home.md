@@ -36,6 +36,8 @@ add links to your midterm pages below here (+ link to your github repo)
 
 * Ben H - A Game About Injury: https://benhaderle.itch.io/a-game-about-injury + https://github.com/benhaderle/Midterm
 
+* Nick - House Sneak: https://neissa.itch.io/house-sneak & https://github.com/NNeissa/Midterm-Project
+
 ***
 
 # WEEK 6 HOMEWORK
