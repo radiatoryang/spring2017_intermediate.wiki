@@ -46,6 +46,8 @@ add links to your midterm pages below here (+ link to your github repo)
 
 * Snippy - Baking Simulator: https://the-snipster.itch.io/baking-simulator  &&  https://github.com/TheSnipster/Midterm-Game
 
+* Josh - North/South: https://joshmelnick.itch.io/northsouth
+
 
 ***
 
