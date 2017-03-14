@@ -58,7 +58,7 @@ add links to your midterm pages below here (+ link to your github repo)
 
 * Gabe - Midterm: https://spacebrogabe.itch.io/intermediate-dev-midterm?secret=PynL7J88KaozwENV55mLUhOK5w & https://github.com/Gaberino/MUCK
 
-
+* Ben B. - Departure: https://bellob.itch.io/departure & https://github.com/BBello1/game_dev-actual-midterm
 ***
 
 # WEEK 6 HOMEWORK
