@@ -54,6 +54,9 @@ add links to your midterm pages below here (+ link to your github repo)
 
 * Simon - Suburban Drift: https://kingslime.itch.io/suburban-drift & https://github.com/yustygamedev/devMidterm
 
+* Easton - Midterm: https://eastoned.itch.io/midterm-project & https://github.com/eastoned/GameDevMidterm
+
+
 ***
 
 # WEEK 6 HOMEWORK
