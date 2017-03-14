@@ -52,7 +52,7 @@ add links to your midterm pages below here (+ link to your github repo)
 
 * Duy - Dear [crush]: https://ddlamm.itch.io/midterm-project-dear-crush & https://github.com/duylam2/gamedev_midterm
 
-*Simon - Suburban Drift: https://kingslime.itch.io/suburban-drift & https://github.com/yustygamedev/devMidterm
+* Simon - Suburban Drift: https://kingslime.itch.io/suburban-drift & https://github.com/yustygamedev/devMidterm
 
 ***
 
