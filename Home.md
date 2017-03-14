@@ -50,6 +50,7 @@ add links to your midterm pages below here (+ link to your github repo)
 
 * Sam - Windows: https://srl447.itch.io/windows & https://github.com/srl447/SecondMidtermRepo
 
+* Duy - Dear [crush]: https://ddlamm.itch.io/midterm-project-dear-crush & https://github.com/duylam2/gamedev_midterm
 
 ***
 
