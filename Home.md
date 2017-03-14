@@ -61,6 +61,8 @@ add links to your midterm pages below here (+ link to your github repo)
 * Ben B. - Departure: https://bellob.itch.io/departure & https://github.com/BBello1/game_dev-actual-midterm
 
 * Julian - levedad: https://solimporta.itch.io/levedad & https://github.com/juliancorderod/midterm
+
+* Marcus - The Wizard of Retail: https://mguimaraes42.itch.io/wizard-of-retail and https://github.com/mzguimaraes/InterDev_midterm
 ***
 
 # WEEK 6 HOMEWORK
