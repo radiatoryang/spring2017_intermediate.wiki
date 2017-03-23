@@ -6,9 +6,9 @@
 
 ***
 
-# STEP 1) make a simple tile prefab placedholder in Unity
+# STEP 1) make a simple tile prefab placeholder in Unity
 
-Make a simple flat cube (scale: 5, 1, 5) and convert it into a prefab (drag-and-drop from Hierarchy into Project tab)
+Make a simple flat cube (scale: 5, 1, 5) and convert it into a prefab (drag-and-drop from Hierarchy into Project tab)... our "grid" will be in increments of 5
 
 Remember: Prefabs are GameObjects that live outside of scenes. More info on Prefabs: http://docs.unity3d.com/Manual/Prefabs.html // short video tutorial: https://unity3d.com/learn/tutorials/modules/beginner/editor/prefabs-concept-usage
 
@@ -41,13 +41,16 @@ Else:
 </pre>
 
 # STEP 3) implement it, test it, stabilize it
-- put pathmaker.cs on a sphere, configure all the prefabs in the Inspector, and test it to make sure it works
-- code it so that all the Pathmakers can only spawn a grand total of 500 tiles in the entire world; how would you do that? (hint: declare a "public static int" and have each Pathmaker check this "globalTileCount", somewhere in your code)...
+- **IMPLEMENT AND TEST:** 
+   - save your scene!!! the code could potentially be infinite / exponential, and crash Unity
+   - put pathmaker.cs on a sphere, configure all the prefabs in the Inspector, and test it to make sure it works
+- **STABILIZE**: code it so that all the Pathmakers can only spawn a grand total of 500 tiles in the entire world; how would you do that? (hint: declare a "public static int" and have each Pathmaker check this "globalTileCount", somewhere in your code? if there are enough tiles, maybe they should self-destruct)
 
 # STEP 4) tune it
 - how long should a pathmaker live? etc.
 - how would you tune the probabilities to generate lots of long hallways?
 - tweak all the probabilities that you want... what % chance is there for a pathmaker to make a pathmaker? is that too high or too low?
+- review our idea of probability "buckets"... like for our Bird.cs in class, we had 50% chance to make slow bird, and 50% chance to make a fast bird... in games, we like extremes and edges, we often want to avoid homogeneous "muddy middle" averages
 
 # STEP 5) randomize it even more
 - randomize 2 more variables in Pathmaker.cs for each different Pathmaker... you would do this in Start()
