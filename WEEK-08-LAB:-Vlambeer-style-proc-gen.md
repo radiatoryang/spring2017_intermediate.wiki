@@ -61,7 +61,8 @@ Else:
 - move the game camera to a position high in the world, and then point it down, so we can see your world get generated
 - CHANGE THE DEFAULT UNITY COLORS, PLEASE, I'M BEGGING YOU
 - add more detail to your original floorTile placeholder -- and let it randomly pick one of 3 different floorTile models, etc. so for example, it could randomly pick a "normal" floor tile, or a cactus, or a rock, or a skull
-- add a simple in-game restart button; let us press [R] to reload the scene and see a new level
+   - **MODEL 3 DIFFERENT TILES IN MAYA! DON'T STOP USING MAYA OR YOU'LL FORGET IT ALL**
+- add a simple in-game restart button; let us press [R] to reload the scene and see a new level generation
 - with UI Text, name your proc generation system ("AwesomeGen", "RobertGen", etc.) and display text that tells us we can press [R]
 
 ***
