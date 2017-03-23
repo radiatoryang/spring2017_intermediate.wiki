@@ -2,6 +2,8 @@
 
 ![](http://www.vlambeer.com/wp-content/uploads/2013/04/level3.gif)
 
+### EXAMPLE FROM PAST SEMESTER: https://rahuljoshi.itch.io/floor-generator?secret=dadn6bQ43QKOu0uNqd101Cayw
+
 ***
 
 # STEP 1) make a simple tile prefab placedholder in Unity
