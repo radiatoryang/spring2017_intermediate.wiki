@@ -44,13 +44,14 @@ Else:
 - **IMPLEMENT AND TEST:** 
    - save your scene!!! the code could potentially be infinite / exponential, and crash Unity
    - put pathmaker.cs on a sphere, configure all the prefabs in the Inspector, and test it to make sure it works
-- **STABILIZE**: code it so that all the Pathmakers can only spawn a grand total of 500 tiles in the entire world; how would you do that? (hint: declare a "public static int" and have each Pathmaker check this "globalTileCount", somewhere in your code? if there are enough tiles, maybe they should self-destruct)
+- **STABILIZE**: code it so that all the Pathmakers can only spawn a grand total of 500 tiles in the entire world; how would you do that?
+   - (hint: declare a "public static int" and have each Pathmaker check this "globalTileCount", somewhere in your code? if there are enough tiles, maybe they should self-destruct)
 
 # STEP 4) tune it
 - how long should a pathmaker live? etc.
 - how would you tune the probabilities to generate lots of long hallways?
 - tweak all the probabilities that you want... what % chance is there for a pathmaker to make a pathmaker? is that too high or too low?
-- review our idea of probability "buckets"... like for our Bird.cs in class, we had 50% chance to make slow bird, and 50% chance to make a fast bird... in games, we like extremes and edges, we often want to avoid homogeneous "muddy middle" averages
+- review our idea of probability "buckets"... e.g. we had 50% chance to spawn a slow NPC, and 50% chance to make a fast NPC, instead of 95% chance of making a medium NPC?... in games, we like extremes and edges, we often want to avoid homogeneous "muddy middle" averages
 
 # STEP 5) randomize it even more
 - randomize 2 more variables in Pathmaker.cs for each different Pathmaker... you would do this in Start()
@@ -66,5 +67,6 @@ Else:
 ***
 
 # bonus optional tasks if you want to do more
+- (intermediate) position the camera to center itself based on your generated world... one way: keep a list of all your spawned tiles, then calculate the average position of all of them, then move your camera to that averaged center
 - (intermediate) learn how to use UI Sliders (https://unity3d.com/learn/tutorials/topics/user-interface-ui/ui-slider) and let us tweak various parameters and settings of our tech demo, then let us click a UI Button to reload the scene
 - (advanced, time-consuming) add a second "wall" pass to your proc gen, that raycasts downwards around each floor tile: if the raycast "fails" that means there's empty void there, then instantiate a Wall tile prefab there until walls surround your entire floorplan
