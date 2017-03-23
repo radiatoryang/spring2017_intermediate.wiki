@@ -74,4 +74,5 @@ Else:
    - raycast downwards around each floor tile (that'd be 8 raycasts per floor tile, in a square "ring" around each tile?)
    - if the raycast "fails" that means there's empty void there, so then instantiate a Wall tile prefab
    - repeat until walls surround your entire floorplan
-   - (you'll get a lot of pointless repeat raycasts, but the "proper" way to do this would involve keeping a bitmap or 2D array of your entire map space, etc.)
+       - (you'll get a lot of pointless repeat raycasts, but the "proper" way to do this would involve keeping a bitmap or 2D array of your entire map space, etc.)
+       - (another way to add walls: (1) while instantiating floors, also instantiate walls around every floor tile, unless there's already a floor tile detected via raycast... (2) when FloorMaker moves, it "tunnels" through walls and deletes any wall it moves into)
