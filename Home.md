@@ -14,6 +14,9 @@
 HOMEWORK GOES BELOW HERE
 ***
 
+# WEEK 8 HOMEWORK
+- https://github.com/radiatoryang/spring2017_intermediate/wiki/WEEK-08-LAB:-Vlambeer-style-proc-gen
+
 # MIDTERM DELIVERABLE, due Monday, March 13th
 - (functional!!!) WebGL player!!
 - have a title screen + list instructions + tell us the goal of the game? we should be able to play the game from start to finish without many questions
