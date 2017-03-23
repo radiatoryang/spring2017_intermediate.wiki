@@ -68,9 +68,10 @@ Else:
 ***
 
 # bonus optional tasks if you want to do more
-- (intermediate) position the camera to center itself based on your generated world... one way: keep a list of all your spawned tiles, then calculate the average position of all of them, then move your camera to that averaged center
-- (intermediate) learn how to use UI Sliders (https://unity3d.com/learn/tutorials/topics/user-interface-ui/ui-slider) and let us tweak various parameters and settings of our tech demo, then let us click a UI Button to reload the scene
+- (intermediate) position the camera to center itself based on your generated world... one way: keep a list of all your spawned tiles, then calculate the average position of all of them, then move your camera to that averaged center and make sure fieldOfView is wide enough?
+- (intermediate) learn how to use UI Sliders (https://unity3d.com/learn/tutorials/topics/user-interface-ui/ui-slider) and let us tweak various parameters and settings of our tech demo, then let us click a UI Button to reload the scene, so we don't need the keyboard anymore
 - (advanced, time-consuming) add a second "wall" pass to your proc gen after it generates all the floors
-   - raycast downwards around each floor tile (that'd be 8 raycasts, in a square "ring" around each tile?)
+   - raycast downwards around each floor tile (that'd be 8 raycasts per floor tile, in a square "ring" around each tile?)
    - if the raycast "fails" that means there's empty void there, so then instantiate a Wall tile prefab
    - repeat until walls surround your entire floorplan
+   - (you'll get a lot of pointless repeat raycasts, but the "proper" way to do this would involve keeping a bitmap or 2D array of your entire map space, etc.)
