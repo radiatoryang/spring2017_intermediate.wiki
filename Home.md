@@ -14,7 +14,7 @@
 HOMEWORK GOES BELOW HERE
 ***
 
-# WEEK 8 HOMEWORK
+# WEEK 8 HOMEWORK, due 3/28
 ### PROC GEN TECH DEMO LAB: https://github.com/radiatoryang/spring2017_intermediate/wiki/WEEK-08-LAB:-Vlambeer-style-proc-gen
 ### JOURNAL 08: https://github.com/radiatoryang/spring2017_intermediate/wiki/WEEK-08-JOURNAL:-what-do-prototypes-prototype%3F
 ***
