@@ -1,6 +1,4 @@
-- join the class Slack https://nyuintermediatesp2017.slack.com
-- sign-up with your @nyu.edu e-mail
-- we will use this Slack instead of e-mail
+- class Slack https://nyuintermediatesp2017.slack.com
 
 ### HOW TO EXPORT WEBGL, UPLOAD YOUR GAME TO ITCH.IO, AND TURN IN PROJECTS
 0. install Unity, MAKE SURE YOU CHECKBOXED "WebGL Build Support" IN THE INSTALLER! [it looks like this image](https://static1.squarespace.com/static/54a80d12e4b03ccd2a07ba13/t/56ae9001be7b96d398624585/1454280730161/?format=750w)
