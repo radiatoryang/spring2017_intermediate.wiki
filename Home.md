@@ -22,7 +22,7 @@ add links to GitHub repos + WebGL tech demos below here:
 
 * Cameron - Tech Demo: https://camerondhall.itch.io/gamedev-procgen-demo & Repo: https://github.com/CamDHall/GameDev_ProcGen_Demo
 
-
+* Snippy: Github: https://github.com/TheSnipster/VlambeerPG && WebGL: (later)
 
 
 
