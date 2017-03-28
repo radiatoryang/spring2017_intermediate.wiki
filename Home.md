@@ -28,7 +28,7 @@ add links to GitHub repos + WebGL tech demos below here:
 
 *Grant - Tech Demo: https://grant-wang.itch.io/funtime-maze-gen & Repo: https://github.com/grantwang96/week08ProcGenHW.git
 
-
+* Sam - Tech Demo: https://srl447.itch.io/procedural-generation & Repo: https://github.com/srl447/ProceduralGen
 
 ***
 
