@@ -34,3 +34,15 @@ Example 2 is a look and feel prototype focused on the communication of functiona
 Example 7 is primarily a role prototype, since it’s working out how the phone communicates its phone-ness.  However, to work that out required the designers to first consider the product’s look and feel.
 
 Example 10 is a look and feel prototype, since its primary purpose was to test ergonomics and usability.
+
+***
+
+Ben H
+
+The four types of prototypes are role, look and feel, implementation, and integration.   Role prototypes illustrate how and where a product will fit into people's lives.  Look and feel prototypes experiment with how a product will appear visually and how people will interact with it.   Implementation prototypes are made to find out how a product will actually technically work.  Integration prototypes are a representation of the complete user experience.
+
+Example 2 is about testing a look and feel for the application while Example 3 tests what functions the application will actually have.
+
+Example 7 is a role prototype because it's designed to test how the product will fit into people's homes.
+
+Example 10 is a look and feel prototype because it's concerned with fine tuning the interaction of the hinge from a feel perspective rather than a technical one.
