@@ -17,3 +17,9 @@ Example 7 seems to take a more integrated approach to the prototype, helping use
 Example 10 mainly examines the rough look and feel of the architect’s computer, while also displaying a minor portion of its role in the user’s life. 
 
 ***
+
+Grant:
+The article presents the prototypes that demonstrate the role of the new object for the user, the look and feel, and the implementation and design of the object. Finally, the fourth type of prototype would be a combination of the other three prototypes to demonstrate a version closer to the final product.
+Example 2 demonstrates the look and feel of the prototype, while Example 3 demonstrates the implementation of the prototype in a typical user setting.
+Example 7 delivers on the look and feel type of prototype, showing off its design in order to integrate it properly in a user setting.
+Example 10 also shows the look and feel of the object, since the user will need to bring a computer that is portable and comfortable. The pizza box design was chosen. It also slightly delves into the role as it is a portable computer.
