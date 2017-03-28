@@ -36,6 +36,8 @@ add links to GitHub repos + WebGL tech demos below here:
 
 * Ben B - https://bellob.itch.io/procedural-generation-week-8 (broken) & https://github.com/BBello1/Week8
 
+* Tyler - https://tfinz.itch.io/proc-gen-squ1dward-and-the-tornado & https://github.com/tylerfinley/ProcGen_Intermediate
+
 ***
 
 # MIDTERM DELIVERABLE, due Monday, March 13th
