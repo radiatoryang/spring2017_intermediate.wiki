@@ -90,9 +90,9 @@ Josh: The four categories of prototypes are ones that primarily deal with Role, 
 
 Where example 2 examines how a human user will react to various things about the product (in this case, how the tools intuitively read and how usable they are), example 3 simply looks at what kinds of results the program should be computing. It cares less about how people will look at it.
 
-Example 7 is a look and feel prototype that experiments in how it communicates to the user what its functions are, as well as early models for aesthetics. While this prototype also does some work to examine role (it has a screen, the receiver can detach, etc.), there is more work being done in order to communicate look and feel.
+Example 7 is a role prototype that looks most closely as how a user would interact with it. Unique design aspects of the prototype (receiver detachable and on the side, screen/button placement, antennae placement, etc.) mostly deal with the usage of the object. There are also some look/feel aspects, like the jagged edges, but they are secondary to the role aspects.
 
-Example 10 is a role prototype. It does almost nothing to deal with how it communicates itself to its user, and has no implementation for the underlying systems, but it does test exactly how it would serve its role in an architect's life.
+Example 10 is a look and feel prototype. Mostly, a feel prototype, to be fair. It deals not at all with the implementation and only slightly with the role of how it would change a persons life. Instead, it deals in how it would feel to have to use it and carry it with you.
 
 ***
 
