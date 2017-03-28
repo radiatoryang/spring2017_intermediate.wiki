@@ -52,7 +52,7 @@ add links to GitHub repos + WebGL tech demos below here:
 
 * Molly - itch: https://mollyweaver.itch.io/prog-gen-level-maker?secret=TxtTItJOwymJXBaWz3qJWLDF4 && Git: https://github.com/molldoll354/ProgGen
 
-* Josh - itch: https://joshmelnick.itch.io/wordgen && Git: 
+* Josh - itch: https://joshmelnick.itch.io/wordgen && Git: https://github.com/joshez/WordGen
 
 * Simon - itch: https://kingslime.itch.io/week-8-tech-demo git: https://github.com/yustygamedev/week8TechDemo
 
