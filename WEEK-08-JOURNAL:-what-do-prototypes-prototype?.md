@@ -183,3 +183,16 @@ Example 10 is a look and feel prototype since it is shown in the grasp of anothe
 Matthew
 
 i forgot to do it :(
+
+*** 
+(late submission)
+
+Turner 
+
+The prototype categories are role, look and feel, implementation, and integration. Role prototypes are focused on the application of the object.  Look and feel are focused on the object's influences on the senses. Implementation prototypes are focused on how the object is constructed.  And finally, integration prototypes are supposed to be objects that prototype role, look and feel, and implementation at the same time.
+
+Example 2 is a look and feel prototype while Example 3 is an implementation prototype.  One is focused on the aesthetics while the other is focused on how those aesthetics would exist in the object.
+
+Example 7 is a role prototype because it asks how the object will fit in someone's daily life.
+
+Example 10 is meant to show how the object will look and feel in the real world.  It shows how someone would interact with it.
