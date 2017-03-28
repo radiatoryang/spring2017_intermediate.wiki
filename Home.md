@@ -49,6 +49,8 @@ add links to GitHub repos + WebGL tech demos below here:
 * Kas - itch: https://kghobadi.itch.io/a-day-at-the-beach && Git: https://github.com/kghobadi/FloorGenerator.git  (nothing on it yet)
 
 * Duy - itch: https://ddlamm.itch.io/vlambeer-procedural-generation && GIT: https://github.com/duylam2/vlambeer_procgen
+
+* Molly - itch: https://mollyweaver.itch.io/prog-gen-level-maker?secret=TxtTItJOwymJXBaWz3qJWLDF4
 ***
 
 # MIDTERM DELIVERABLE, due Monday, March 13th
