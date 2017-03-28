@@ -26,7 +26,7 @@ add links to GitHub repos + WebGL tech demos below here:
 
 * Nick - Tech Demo: https://neissa.itch.io/vlambeer-procedural-generator & https://github.com/NNeissa/Vlambeer-Procedural-Generator
 
-
+*Grant - Tech Demo: https://grant-wang.itch.io/funtime-maze-gen & Repo: https://github.com/grantwang96/week08ProcGenHW.git
 
 
 
