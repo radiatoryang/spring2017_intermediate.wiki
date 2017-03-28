@@ -22,7 +22,7 @@ add links to GitHub repos + WebGL tech demos below here:
 
 * Cameron - Tech Demo: https://camerondhall.itch.io/gamedev-procgen-demo & Repo: https://github.com/CamDHall/GameDev_ProcGen_Demo
 
-* Snippy: Github: https://github.com/TheSnipster/VlambeerPG && WebGL: https://the-snipster.itch.io/vlambeer-pg (working but incomplete)
+* Snippy: Github: https://github.com/TheSnipster/VlambeerPG && WebGL: https://the-snipster.itch.io/vlambeer-pg (working but funny)
 
 * Nick - Tech Demo: https://neissa.itch.io/vlambeer-procedural-generator & https://github.com/NNeissa/Vlambeer-Procedural-Generator
 
