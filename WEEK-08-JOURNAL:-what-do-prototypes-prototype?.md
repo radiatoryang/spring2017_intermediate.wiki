@@ -58,3 +58,17 @@ Example 2 shows the ways the user can actually manipulate the artifact, and is f
 Example 7 is primarily a role prototype, presenting user visual cues to teach them to use it. However, it also presents a strong look and feel, because it’s used to gauge buyer desirability towards the artifact.
 
 Example 10 is a look and feel prototype, because it concerns with how the user interacts with the object - how he carries it, does it feel awkward to do so, etc.
+
+***
+
+Kate Smith
+
+The four categories of prototypes are: 1. prototypes focused on the role of the product, 2. prototypes focused on the look and feel of the product, 3. prototypes focused on implementation of the product, and 4. prototypes combining of all three of those prototyping focuses.
+
+Example 2 is a look and feel prototype whereas example 3 is an implementation prototype. 
+
+Example 7 is a role prototype because its intention was “to help subjects
+imagine such a product in the store and in their homes or offices”, to convey to people its intended role.
+
+Example 10 is a look and feel prototype due to its intention of testing usability.
+
