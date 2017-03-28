@@ -58,6 +58,8 @@ add links to GitHub repos + WebGL tech demos below here:
 
 * Ben H - https://benhaderle.itch.io/forest-generator + https://github.com/benhaderle/mapGenerator
 
+* Gabe - https://github.com/Gaberino/ProcGenHW
+
 ***
 
 # MIDTERM DELIVERABLE, due Monday, March 13th
