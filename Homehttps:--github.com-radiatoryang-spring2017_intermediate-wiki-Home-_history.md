@@ -44,6 +44,8 @@ add links to GitHub repos + WebGL tech demos below here:
 
 * Easton - ITCH: https://eastoned.itch.io/procgen-practice && GIT: https://github.com/eastoned/ProcGen
 
+* Matthew - github : https://github.com/mcr431/MazeGenerator && itch : https://miniruss.itch.io/dungeon-generator
+
 
 ***
 
