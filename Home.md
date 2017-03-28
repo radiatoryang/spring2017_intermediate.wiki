@@ -30,6 +30,8 @@ add links to GitHub repos + WebGL tech demos below here:
 
 * Sam - Tech Demo: https://srl447.itch.io/procedural-generation & Repo: https://github.com/srl447/ProceduralGen
 
+* Marcus – https://mguimaraes42.itch.io/dungen && https://github.com/mzguimaraes/procgen_maze
+
 ***
 
 # MIDTERM DELIVERABLE, due Monday, March 13th
