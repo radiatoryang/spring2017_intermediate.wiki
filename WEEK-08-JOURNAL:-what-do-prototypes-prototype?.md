@@ -93,3 +93,15 @@ Where example 2 examines how a human user will react to various things about the
 Example 7 is a look and feel prototype that experiments in how it communicates to the user what its functions are, as well as early models for aesthetics. While this prototype also does some work to examine role (it has a screen, the receiver can detach, etc.), there is more work being done in order to communicate look and feel.
 
 Example 10 is a role prototype. It does almost nothing to deal with how it communicates itself to its user, and has no implementation for the underlying systems, but it does test exactly how it would serve its role in an architect's life.
+
+***
+
+Julian Cordero
+
+The four categories of prototypes are role, look and feel, implementation and integration. Role prototypes explore what the function of the artifact serve for the user's life. Look and feel prototypes explore the concrete sensory experience of using the artifact. Implementation prototypes explore how the artifact will be built. Integration prototypes combine these three types of prototypes in balance.
+
+Example 2 is a look and feel prototype that focuses on communicating how it functions, while example 3 is an implementation prototype that works out what functions the artifact can actually have.
+
+Example 7 is a role prototype because it explores how the phone presents its functions to the user, helping the user picture the phone's role in their lives. 
+
+Example 10 is a look and feel prototype because explores how the pizza box feels for the user.
