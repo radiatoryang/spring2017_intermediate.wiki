@@ -40,6 +40,8 @@ add links to GitHub repos + WebGL tech demos below here:
 
 * Tyler - https://tfinz.itch.io/proc-gen-squ1dward-and-the-tornado & https://github.com/tylerfinley/ProcGen_Intermediate
 
+* Kate - https://katesmith.itch.io/sprite-brite & https://github.com/katesuzannah/ProcGenAssignment
+
 ***
 
 # MIDTERM DELIVERABLE, due Monday, March 13th
