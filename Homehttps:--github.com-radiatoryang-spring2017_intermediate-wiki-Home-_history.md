@@ -46,6 +46,8 @@ add links to GitHub repos + WebGL tech demos below here:
 
 * Matthew - github : https://github.com/mcr431/MazeGenerator && itch : https://miniruss.itch.io/dungeon-generator
 
+* Kas - itch: https://kghobadi.itch.io/a-day-at-the-beach && Git: https://github.com/kghobadi/FloorGenerator.git  (nothing on it yet)
+
 
 ***
 
