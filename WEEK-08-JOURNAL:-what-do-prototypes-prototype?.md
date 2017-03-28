@@ -84,4 +84,10 @@ Example 7 is mostly a role prototype because its finished look is meant not so m
 
 Example 10 is a look and feel prototype, because it allows the designers to evaluate the user’s experience of holding and maneuvering with an object that approximates the intended artifact’s size and weight.
 
+Josh: The four categories of prototypes are ones that primarily deal with Role, with Look and Feel, with Implementation, and then an integrated approach that incorporates all three. Role prototypes inspect what the product will do for a person and how it would do it. Look and Feel deal with the audio/visual aspects and how they communicate things about the product. Implementation prototypes deal in the actual substance of how a thing operates, outside of how any user interacts with it.
 
+Where example 2 examines how a human user will react to various things about the product (in this case, how the tools intuitively read and how usable they are), example 3 simply looks at what kinds of results the program should be computing. It cares less about how people will look at it.
+
+Example 7 is a look and feel prototype that experiments in how it communicates to the user what its functions are, as well as early models for aesthetics. While this prototype also does some work to examine role (it has a screen, the receiver can detach, etc.), there is more work being done in order to communicate look and feel.
+
+Example 10 is a role prototype. It does almost nothing to deal with how it communicates itself to its user, and has no implementation for the underlying systems, but it does test exactly how it would serve its role in an architect's life.
