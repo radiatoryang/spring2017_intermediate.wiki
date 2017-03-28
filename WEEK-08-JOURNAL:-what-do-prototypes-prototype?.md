@@ -138,3 +138,17 @@ Example 2 is primarily used to test the interaction of manipulating objects, the
 Example 7 is a role and look and feel prototype. The prototype is intended to mimic as closely as possible how the product would look and feel like, which will also communicate the role it would have when produced and used. The prototype doesn’t address implementation.
 
 Example 10 is primarily a look and feel prototype. The pizza box replicates the weight and form of a rectilinear computer. It is a very efficient prototype to field test what form the portable computer should take, as it is given to architects to carry around and simulate what the final product would feel like.
+
+***
+
+Easton
+
+The four categories of prototypes are role, look and feel, implementation, and integration.
+
+The difference between example 2 and example 3 is that example 2 is a look and feel prototype while example 3 is an implementation prototype.
+
+Example 7 is a role prototype because it replicates the use of a telephone’s use and visual design cues to inform the user of its purpose.
+
+Example 10 is a look and feel prototype, with some minor role prototyping, because it demonstrates how the artifact would be interacted with by the user(with the role being used in context).
+
+***
