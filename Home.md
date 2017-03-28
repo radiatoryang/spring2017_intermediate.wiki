@@ -24,7 +24,7 @@ add links to GitHub repos + WebGL tech demos below here:
 
 * Snippy: Github: https://github.com/TheSnipster/VlambeerPG && WebGL: (later)
 
-* Nick - Tech Dempo: https://neissa.itch.io/vlambeer-procedural-generator & https://github.com/NNeissa/Vlambeer-Procedural-Generator
+* Nick - Tech Demo: https://neissa.itch.io/vlambeer-procedural-generator & https://github.com/NNeissa/Vlambeer-Procedural-Generator
 
 
 
