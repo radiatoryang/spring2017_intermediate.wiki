@@ -23,3 +23,14 @@ The article presents the prototypes that demonstrate the role of the new object 
 Example 2 demonstrates the look and feel of the prototype, while Example 3 demonstrates the implementation of the prototype in a typical user setting.
 Example 7 delivers on the look and feel type of prototype, showing off its design in order to integrate it properly in a user setting.
 Example 10 also shows the look and feel of the object, since the user will need to bring a computer that is portable and comfortable. The pizza box design was chosen. It also slightly delves into the role as it is a portable computer.
+
+***
+
+Marcus:
+Role prototypes try to find the the product’s niche within the target audience’s life.  Implementation prototypes try to get at how the product will function.  Look and feel prototypes work out UI/UX type things.  Finally, Integration prototypes try to figure out how meld the previous three types.
+
+Example 2 is a look and feel prototype focused on the communication of functionality, while example 3 is an implementation prototype that’s looking to figure out what the tools available can provide for.
+
+Example 7 is primarily a role prototype, since it’s working out how the phone communicates its phone-ness.  However, to work that out required the designers to first consider the product’s look and feel.
+
+Example 10 is a look and feel prototype, since its primary purpose was to test ergonomics and usability.
