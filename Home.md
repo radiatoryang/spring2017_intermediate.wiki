@@ -32,6 +32,8 @@ add links to GitHub repos + WebGL tech demos below here:
 
 * Marcus – https://mguimaraes42.itch.io/dungen && https://github.com/mzguimaraes/procgen_maze
 
+* julian - https://solimporta.itch.io/cuicagen & https://github.com/juliancorderod/procgenassignment
+
 ***
 
 # MIDTERM DELIVERABLE, due Monday, March 13th
