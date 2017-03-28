@@ -34,7 +34,7 @@ add links to GitHub repos + WebGL tech demos below here:
 
 * julian - https://solimporta.itch.io/cuicagen & https://github.com/juliancorderod/procgenassignment
 
-* Ben B - https://bellob.itch.io/procedural-generation-week-8 (currently broken, unsure why) & (coming)
+* Ben B - https://bellob.itch.io/procedural-generation-week-8 (broken) & https://github.com/BBello1/Week8
 
 ***
 
