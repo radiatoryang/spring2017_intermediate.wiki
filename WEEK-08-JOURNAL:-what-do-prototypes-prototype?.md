@@ -46,3 +46,15 @@ Example 2 is about testing a look and feel for the application while Example 3 t
 Example 7 is a role prototype because it's designed to test how the product will fit into people's homes.
 
 Example 10 is a look and feel prototype because it's concerned with fine tuning the interaction of the hinge from a feel perspective rather than a technical one.
+
+***
+
+Snippy Nguyen
+
+The first three categories of prototypes are prototypes that explore role (what does the artifact do), prototypes that explore look and feel (sensory feedback when interacting with the artifact), and prototypes that determine implementation (how the artifact actually works). The fourth is integration prototypes, which address all three areas in some balance. 
+
+Example 2 shows the ways the user can actually manipulate the artifact, and is focused on the look and feel of the artifact. Example 3 figures out what kind of interactions the current technology can allow (ex. How to render 3D quickly even for slower machines).
+
+Example 7 is primarily a role prototype, presenting user visual cues to teach them to use it. However, it also presents a strong look and feel, because it’s used to gauge buyer desirability towards the artifact.
+
+Example 10 is a look and feel prototype, because it concerns with how the user interacts with the object - how he carries it, does it feel awkward to do so, etc.
