@@ -36,6 +36,8 @@ add links to GitHub repos + WebGL tech demos below here:
 
 * Ben B - https://bellob.itch.io/procedural-generation-week-8 (broken) & https://github.com/BBello1/Week8
 
+* Turner - Tech Demo: https://cookietromster.itch.io/procedural-generator?secret=N9TKAGhIxJUo4qFggsKIjNKar8 & Repo:https://github.com/Tromter/proceduralGen
+
 * Tyler - https://tfinz.itch.io/proc-gen-squ1dward-and-the-tornado & https://github.com/tylerfinley/ProcGen_Intermediate
 
 ***
