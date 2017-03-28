@@ -164,3 +164,13 @@ Example 7 is a role prototype, but uses many elements from a look and feel proto
 Example 10 is a look and feel prototype, as it primarily focuses on how the computer would feel to carry around. By being tested on site, it also works as minor role prototype, allowing the team to see how it fits into an architect's life. 
 
 ***
+
+Nick
+
+The four different types of prototype categories are Role Prototypes, Integration Prototypes, Look and Feel Prototypes, and Implementation Prototypes.  
+
+The difference between example 2 and example 3 is that example 2 is a Look and Feel Prototype which allows the viewer to get a feel for the asset that is being developed as well as its dimensions.  Example 3 is an Implementation Prototype represents how the look and feel prototype model would act in a specific scene.
+
+Example 7 is a Role Prototype because the image is solely of the object.  It represents how we would see it in its lone-self in an environment that we would deem appropriate.
+
+Example 10 is a look and feel prototype since it is shown in the grasp of another human and with relative scale.  This prototype allows the viewer of this to understand how they would then interact and see this model if in reality.
