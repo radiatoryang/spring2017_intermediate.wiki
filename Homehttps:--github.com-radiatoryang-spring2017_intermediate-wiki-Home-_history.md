@@ -42,6 +42,9 @@ add links to GitHub repos + WebGL tech demos below here:
 
 * Kate - https://katesmith.itch.io/sprite-brite & https://github.com/katesuzannah/ProcGenAssignment
 
+* Easton - ITCH: https://eastoned.itch.io/procgen-practice && GIT: https://github.com/eastoned/ProcGen
+
+
 ***
 
 # MIDTERM DELIVERABLE, due Monday, March 13th
