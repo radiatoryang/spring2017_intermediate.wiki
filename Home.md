@@ -56,7 +56,7 @@ add links to GitHub repos + WebGL tech demos below here:
 
 * Simon - itch: https://kingslime.itch.io/week-8-tech-demo git: https://github.com/yustygamedev/week8TechDemo
 
-* Ben H - https://benhaderle.itch.io/forest-generator 
+* Ben H - https://benhaderle.itch.io/forest-generator + https://github.com/benhaderle/mapGenerator
 
 ***
 
