@@ -105,3 +105,15 @@ Example 2 is a look and feel prototype that focuses on communicating how it func
 Example 7 is a role prototype because it explores how the phone presents its functions to the user, helping the user picture the phone's role in their lives. 
 
 Example 10 is a look and feel prototype because explores how the pizza box feels for the user.
+
+***
+
+Ben B.
+
+The four categories of prototypes are role prototypes, look and feel prototypes, implementation prototypes and integration prototypes.
+
+The difference between example 2 and 3 is that example 2 tests for the look and feel of the interface while example 3 tests how the interface might be actually implemented.
+
+Example 7 is a role prototype because it is designed to imply it performs a certain function through specific cues.
+
+Example 10 is a look and feel prototype because it tests for the realistic usability of the pizza box.
