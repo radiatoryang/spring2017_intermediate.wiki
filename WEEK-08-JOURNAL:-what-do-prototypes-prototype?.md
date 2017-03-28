@@ -152,3 +152,15 @@ Example 7 is a role prototype because it replicates the use of a telephone’s u
 Example 10 is a look and feel prototype, with some minor role prototyping, because it demonstrates how the artifact would be interacted with by the user(with the role being used in context).
 
 ***
+
+Simon
+
+The reading labels 4 types of prototypes: Role prototypes, which focus on the function and interaction of the product, Look and Feel prototypes, which focus on the... uh... look and feel of the product, implementation prototypes, which focus on the technology and process behind the product, and Integration prototypes, which bring all three previous categories together. 
+
+Example 2 solidified the target visual representation of the actions you perform in the 3D design software, while example 3 tried to implement the concepts into an actual working program. 
+
+Example 7 is a role prototype, but uses many elements from a look and feel prototype in order to communicate its role to potential buyers. 
+
+Example 10 is a look and feel prototype, as it primarily focuses on how the computer would feel to carry around. By being tested on site, it also works as minor role prototype, allowing the team to see how it fits into an architect's life. 
+
+***
