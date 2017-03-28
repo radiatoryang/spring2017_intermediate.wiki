@@ -51,6 +51,9 @@ add links to GitHub repos + WebGL tech demos below here:
 * Duy - itch: https://ddlamm.itch.io/vlambeer-procedural-generation && GIT: https://github.com/duylam2/vlambeer_procgen
 
 * Molly - itch: https://mollyweaver.itch.io/prog-gen-level-maker?secret=TxtTItJOwymJXBaWz3qJWLDF4 && Git: https://github.com/molldoll354/ProgGen
+
+* Josh - itch: https://joshmelnick.itch.io/wordgen && Git: 
+
 ***
 
 # MIDTERM DELIVERABLE, due Monday, March 13th
