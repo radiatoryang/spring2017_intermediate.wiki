@@ -72,3 +72,16 @@ imagine such a product in the store and in their homes or offices”, to convey 
 
 Example 10 is a look and feel prototype due to its intention of testing usability.
 
+***
+
+Tyler Finley
+
+The four types of prototypes are as follows: role, which explores functionality; look and feel, which is what the sensory experience of using the artifact is like; implementation, which is how the artifact carries out its function; and integration, which combines these three types to in a more fully realized prototype.
+
+Example 2 is a look and feel prototype that isolates a single simulated object with tools that will feel like the eventual programmed tools, while Example 3 is an implementation prototype that considers rendering capabilities.
+
+Example 7 is mostly a role prototype because its finished look is meant not so much to indicate the experience of using the object but to convey functionality—i.e. this object will do things similar to a phone.
+
+Example 10 is a look and feel prototype, because it allows the designers to evaluate the user’s experience of holding and maneuvering with an object that approximates the intended artifact’s size and weight.
+
+
