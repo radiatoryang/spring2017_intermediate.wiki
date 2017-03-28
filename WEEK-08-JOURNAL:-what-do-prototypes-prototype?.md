@@ -10,6 +10,15 @@
 add responses below here
 ***
 
+Cameron:
+The prototype categories are how the prototype effects the user, the look and feel of the prototype, and the technical application of the prototype. 
+
+Example 2 is testing the look and feel of the prototype while example 3 demonstrates the prototypes actual functionality.
+
+Example 7 is a role prototype since it is meant to teach users what they can get from the prototype.
+
+Example 10 is a look and feel prototype that examines how the user feels using it.
+
 Kas:
 The author seems to present 3 categories of prototypes:  prototypes that investigate the role of an artifact in the user’s life, prototypes that layout the look and feel of an artifact’s design, and prototypes that outline how an artifact will function in a more technical manner. The fourth category would be an integration of these other 3 types of prototypes, allowing a more multifaceted approach. 
 While Example 2 attempts to plan for the look and feel of the spatial application, Example 3 is more focused on how the application would work and what functions would be available to the user. 
