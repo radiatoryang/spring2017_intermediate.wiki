@@ -184,6 +184,12 @@ Matthew
 
 i forgot to do it :(
 
+As my submission is late, I'm going to stray away from the prompt since I don't think it would do much now to answer questions that have already been answered.
+
+What I took most from the reading was that A) a prototype is not just a "work in progress" version of whatever you are making and B) it doesn't need to be an accurate representation of the final product. Whenever I have someone test something I'm making, I always tend to try to make it fit those two categories. I think I would benefit greatly from being able to better present a relatively small set of variables (not just code variables) that users can test and give feedback on. Too often I try to strive for the integration prototype without ever giving enough credit to all the facets that make an integrated product and therefore lose a lot of valuable feedback that I could get about more specific things.
+
+Additionally, my design and development process is fairly haphazard, rarely taking the time to separate the many different aspects. It would be helpful for me to take a clearer focus towards the different parts -- design, aesthetic development, technical development, etc -- that would better allow me to get helpful feedback in each of these areas as opposed to the generalized feedback that is a result of my general prototypes.
+
 *** 
 (late submission)
 
