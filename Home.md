@@ -19,6 +19,7 @@ HOMEWORK GOES BELOW HERE
     - look and feel (how do users interact with it?) (e.g. player movement, controls, UI)
     - role (why would users use it? what's the point?) (e.g. game design, level design, user experience)
     - implementation (does this even work?) (e.g. tech demos, isolated game systems, stress test, etc)
+- **no WebGL build required this week**
 
 # FINAL PROJECT BRIEF:
 - in groups of 4, make a short 1 or 2 player WebGL game about **an internet meme / aspect of internet culture**
