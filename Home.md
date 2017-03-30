@@ -54,7 +54,7 @@ add links to GitHub repos + WebGL tech demos below here:
 
 * Josh - itch: https://joshmelnick.itch.io/wordgen && Git: https://github.com/joshez/WordGen
 
-* Simon - itch: https://kingslime.itch.io/week-8-tech-demo git: https://github.com/yustygamedev/week8TechDemo
+* Simon - itch: https://kingslime.itch.io/week-8-tech-demo?password=whatisrobertszodiacsign git: https://github.com/yustygamedev/week8TechDemo
 
 * Ben H - https://benhaderle.itch.io/forest-generator + https://github.com/benhaderle/mapGenerator
 
