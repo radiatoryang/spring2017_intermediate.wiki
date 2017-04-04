@@ -12,6 +12,11 @@
 HOMEWORK GOES BELOW HERE
 ***
 
+# WEEK 10 HOMEWORK, due 4/11
+- have a very basic "integrated systems" prototype ready for playtest on Thursday 4/13
+
+***
+
 # WEEK 9 HOMEWORK, due 4/4
 - identify 4 directions / systems / features... **assign task cards on your GitHub repo's "Projects" tab!**
 - prototype your task in Unity... **WORK ONLY ON YOUR PERSONAL BRANCH, DO NOT WORK ON "MASTER" BRANCH**
