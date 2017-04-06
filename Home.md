@@ -25,7 +25,8 @@ HOMEWORK GOES BELOW HERE
 ***
 
 # WEEK 10 HOMEWORK, due 4/11
-- have a very basic "integrated systems" prototype ready for playtest on Thursday 4/13
+- did you have a kinda-together prototype ready on Thursday 4/6?
+- have a working "integrated systems" prototype ready for playtest on Thursday 4/13
 
 ***
 
