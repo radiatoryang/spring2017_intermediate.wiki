@@ -33,11 +33,11 @@ HOMEWORK GOES BELOW HERE
 	- what did you expect, and what surprised you? 
 	- when you had conflicts in your group, why do you think those conflicts happened? when was your group stressed? how could you have resolved the conflict differently?
 
-### GROUP: deliverable
+### GROUP: public webpage with playable game
 - make a publicly-accessible webpage on itch.io with:
     - name of your game
-	- 1 paragraph description: what is this game? what do we do in it? what was interesting about this meme / aspect of internet culture?
-	- 1 paragraph process: what was easy to do, what was hard to do? what systems in unity do you rely upon?
+	- short 1 paragraph description: what is this game? what do we do in it? what was interesting about this meme / aspect of internet culture?
+	- short 1 paragraph process: what was easy to do, what was hard to do? what systems in unity do you rely upon?
 	- 3 screenshots (1280x720 or higher resolution)
 	- link to 1-2 minute YouTube video (record your game using OBS https://obsproject.com/)
 	- group member names, credits
