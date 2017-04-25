@@ -31,7 +31,7 @@ HOMEWORK GOES BELOW HERE
 - write 1 paragraph: 
 	- did you do what you set out to do? 
 	- what did you expect, and what surprised you? 
-	- when you had conflicts in your group, why do you think those conflicts happened? when was your group stressed?
+	- when you had conflicts in your group, why do you think those conflicts happened? when was your group stressed? how could you have resolved the conflict differently?
 
 ### GROUP: deliverable
 - make a publicly-accessible webpage on itch.io with:
